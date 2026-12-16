@@ -1,0 +1,87 @@
+{
+  "canal": {
+    "nome": "Subsolo Financeiro",
+    "nicho": "financas_e_economia",
+    "categoria_youtube": "27",
+    "idioma": "pt-BR",
+    "privacidade_padrao": "public"
+  },
+  "limites": {
+    "max_longos_dia": 1,
+    "max_shorts_dia": 2,
+    "max_uploads_por_execucao": 1
+  },
+  "captura": {
+    "fontes": ["pixabay"],
+    "queries_longo": [
+      "stock market dark screen",
+      "city skyline night aerial",
+      "counting money cash dark",
+      "corporate building glass night",
+      "gold bars finance",
+      "chess strategy dark",
+      "luxury watch macro dark",
+      "financial district night"
+    ],
+    "queries_short": [
+      "cash money dark",
+      "stock chart trading",
+      "city night timelapse",
+      "businessman suit dark",
+      "gold coins macro",
+      "counting money",
+      "stock market chart",
+      "office night"
+    ],
+    "duracao_min_clipe_seg": 5,
+    "largura_min_px": 720
+  },
+  "edicao": {
+    "fps": 30,
+    "duracao_corte_longo_seg": 5.0,
+    "qtd_clipes_longo": 18,
+    "duracao_corte_short_seg": 4.0,
+    "qtd_clipes_short": 8,
+    "filtro_cor": "eq=contrast=1.10:brightness=-0.03:saturation=0.80",
+    "aplicar_vinheta": true,
+    "fator_velocidade": 1.03,
+    "marca_dagua": "assets/logo.png",
+    "pasta_musicas": "assets/musicas",
+    "volume_musica_com_voz": 0.14,
+    "volume_musica_sem_voz": 0.45
+  },
+  "narracao": {
+    "ativar_edge_tts": true,
+    "voz_edge_tts": "pt-BR-AntonioNeural",
+    "pasta_roteiros": "content/roteiros"
+  },
+  "legendas": {
+    "ativar": true,
+    "fonte": "DejaVu Sans",
+    "tamanho_short": 62,
+    "tamanho_longo": 48,
+    "max_palavras_short": 4,
+    "max_palavras_longo": 6,
+    "caixa_alta_short": true,
+    "cor_primaria": "&H00FFFFFF",
+    "cor_contorno": "&H00000000",
+    "margem_inferior_short": 280,
+    "margem_inferior_longo": 70
+  },
+  "metadados": {
+    "titulo_padrao_longo": "O Que os Bancos Não Querem Que Você Saiba Sobre Seu Dinheiro",
+    "titulo_padrao_short": "A Armadilha Silenciosa Que Destrói Seu Patrimônio",
+    "descricao_rodape": "Inscreva-se no Subsolo Financeiro para descobrir os bastidores do dinheiro, estratégias de patrimônio e a lógica oculta da economia.",
+    "tags_base": [
+      "finanças",
+      "educação financeira",
+      "dinheiro",
+      "investimentos",
+      "economia",
+      "subsolo financeiro",
+      "bastidores do dinheiro",
+      "mentalidade financeira"
+    ],
+    "hashtags_shorts": ["#Shorts", "#financas", "#dinheiro", "#investimentos"]
+  }
+}

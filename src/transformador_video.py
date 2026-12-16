@@ -1,0 +1,211 @@
+import os
+import random
+import subprocess
+from src.analisador_video import analisar_video
+
+TEMP_BUILD_DIR = os.path.join("temp", "build")
+
+
+def _escolher_trilha_audio(pasta_musicas: str) -> str | None:
+    if not pasta_musicas or not os.path.isdir(pasta_musicas):
+        return None
+    arquivos = [
+        os.path.join(pasta_musicas, f)
+        for f in os.listdir(pasta_musicas)
+        if f.lower().endswith((".mp3", ".wav", ".m4a", ".aac"))
+    ]
+    return random.choice(arquivos) if arquivos else None
+
+
+def _escapar_caminho_ffmpeg(caminho: str) -> str:
+    """Escapa barras e dois-pontos para uso seguro no filtro ass= do FFmpeg."""
+    abs_path = os.path.abspath(caminho).replace("\\", "/")
+    abs_path = abs_path.replace(":", "\\:").replace("'", "\\'")
+    return abs_path
+
+
+def _preparar_clipe_unico(
+    caminho_entrada: str,
+    caminho_saida: str,
+    duracao_corte: float,
+    largura: int,
+    altura: int,
+    fps: int,
+    filtro_cor: str,
+    aplicar_vinheta: bool,
+    fator_velocidade: float,
+    marca_dagua: str | None = None,
+):
+    """
+    Transforma cada clipe individualmente:
+    - escolhe um ponto de início aleatório válido dentro do clipe original
+    - padroniza resolução (16:9 ou 9:16), FPS e espaço de cor
+    - aplica grade de cor do canal, vinheta opcional e ajuste leve de ritmo
+    - remove áudio original e metadados de origem
+    """
+    info = analisar_video(caminho_entrada)
+    duracao_orig = info["duracao"]
+    duracao_fonte_necessaria = duracao_corte * fator_velocidade
+
+    max_inicio = max(0.0, duracao_orig - duracao_fonte_necessaria - 0.2)
+    inicio_seg = round(random.uniform(0.0, max_inicio), 2) if max_inicio > 0.3 else 0.0
+
+    filtros = [
+        f"scale={largura}:{altura}:force_original_aspect_ratio=increase",
+        f"crop={largura}:{altura}",
+        f"setpts=PTS/{fator_velocidade}",
+        f"fps={fps}",
+    ]
+    if filtro_cor:
+        filtros.append(filtro_cor)
+    if aplicar_vinheta:
+        filtros.append("vignette=PI/5")
+
+    cadeia_base = ",".join(filtros)
+
+    cmd = ["ffmpeg", "-y", "-ss", str(inicio_seg), "-i", caminho_entrada]
+
+    if marca_dagua and os.path.exists(marca_dagua):
+        cmd.extend(["-i", marca_dagua])
+        filter_complex = (
+            f"[0:v]{cadeia_base}[bg];"
+            f"[1:v]scale={int(largura * 0.14)}:-1,format=rgba,colorchannelmixer=aa=0.55[wm];"
+            f"[bg][wm]overlay=W-w-36:H-h-36[vout]"
+        )
+        cmd.extend(["-filter_complex", filter_complex, "-map", "[vout]"])
+    else:
+        cmd.extend(["-vf", cadeia_base])
+
+    cmd.extend([
+        "-t", str(duracao_corte),
+        "-an",
+        "-map_metadata", "-1",
+        "-c:v", "libx264",
+        "-preset", "veryfast",
+        "-crf", "23",
+        "-pix_fmt", "yuv420p",
+        caminho_saida,
+    ])
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def montar_video_unico(
+    clipes: list[dict],
+    caminho_final: str,
+    cfg: dict,
+    formato: str = "shorts",
+    caminho_narracao: str | None = None,
+    caminho_legenda: str | None = None,
+) -> str:
+    """
+    Constrói um vídeo composto e único a partir de múltiplos clipes licenciados,
+    adicionando identidade visual do canal, narração original, trilha livre e legenda .ass.
+    """
+    if not clipes:
+        raise ValueError("Nenhum clipe disponível para montagem.")
+
+    os.makedirs(TEMP_BUILD_DIR, exist_ok=True)
+    os.makedirs(os.path.dirname(caminho_final) or ".", exist_ok=True)
+
+    edicao = cfg["edicao"]
+    eh_short = formato == "shorts"
+    largura, altura = (1080, 1920) if eh_short else (1920, 1080)
+    fps = int(edicao.get("fps", 30))
+    duracao_corte = float(
+        edicao["duracao_corte_short_seg"] if eh_short else edicao["duracao_corte_longo_seg"]
+    )
+    filtro_cor = edicao.get("filtro_cor", "")
+    aplicar_vinheta = bool(edicao.get("aplicar_vinheta", True))
+    fator_velocidade = float(edicao.get("fator_velocidade", 1.03))
+    marca_dagua = edicao.get("marca_dagua")
+
+    # 1. Transforma cada clipe individualmente
+    segmentos = []
+    for idx, clipe in enumerate(clipes):
+        seg_path = os.path.join(TEMP_BUILD_DIR, f"seg_{idx:03d}.mp4")
+        _preparar_clipe_unico(
+            caminho_entrada=clipe["caminho_local"],
+            caminho_saida=seg_path,
+            duracao_corte=duracao_corte,
+            largura=largura,
+            altura=altura,
+            fps=fps,
+            filtro_cor=filtro_cor,
+            aplicar_vinheta=aplicar_vinheta,
+            fator_velocidade=fator_velocidade,
+            marca_dagua=marca_dagua,
+        )
+        segmentos.append(seg_path)
+
+    # 2. Concatena os segmentos sem recodificar vídeo
+    lista_concat = os.path.join(TEMP_BUILD_DIR, "concat_list.txt")
+    with open(lista_concat, "w", encoding="utf-8") as f:
+        for seg in segmentos:
+            f.write(f"file '{os.path.abspath(seg)}'\n")
+
+    video_mudo = os.path.join(TEMP_BUILD_DIR, "video_mudo.mp4")
+    subprocess.run(
+        [
+            "ffmpeg", "-y",
+            "-f", "concat", "-safe", "0",
+            "-i", lista_concat,
+            "-c", "copy",
+            video_mudo,
+        ],
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+
+    # 3. Mixa áudio (narração + trilha) e queima legenda .ass sincronizada (se houver)
+    trilha = _escolher_trilha_audio(edicao.get("pasta_musicas", ""))
+    tem_voz = bool(caminho_narracao and os.path.exists(caminho_narracao))
+    tem_legenda = bool(caminho_legenda and os.path.exists(caminho_legenda))
+
+    cmd = ["ffmpeg", "-y", "-i", video_mudo]
+    filtros_complexos = []
+
+    if tem_legenda:
+        ass_escapado = _escapar_caminho_ffmpeg(caminho_legenda)
+        filtros_complexos.append(f"[0:v]ass='{ass_escapado}'[vout]")
+        mapa_video = "[vout]"
+        codec_video = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p"]
+    else:
+        mapa_video = "0:v"
+        codec_video = ["-c:v", "copy"]
+
+    if tem_voz and trilha:
+        vol_mus = float(edicao.get("volume_musica_com_voz", 0.14))
+        cmd.extend(["-i", caminho_narracao, "-stream_loop", "-1", "-i", trilha])
+        filtros_complexos.append(
+            f"[1:a]volume=1.0[voz];[2:a]volume={vol_mus}[mus];"
+            f"[voz][mus]amix=inputs=2:duration=first:dropout_transition=2[aout]"
+        )
+        mapa_audio = "[aout]"
+    elif tem_voz:
+        cmd.extend(["-i", caminho_narracao])
+        mapa_audio = "1:a"
+    elif trilha:
+        vol_mus = float(edicao.get("volume_musica_sem_voz", 0.45))
+        cmd.extend(["-stream_loop", "-1", "-i", trilha])
+        filtros_complexos.append(f"[1:a]volume={vol_mus}[aout]")
+        mapa_audio = "[aout]"
+    else:
+        cmd.extend(["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"])
+        mapa_audio = "1:a"
+
+    if filtros_complexos:
+        cmd.extend(["-filter_complex", ";".join(filtros_complexos)])
+
+    cmd.extend([
+        "-map", mapa_video,
+        "-map", mapa_audio,
+        *codec_video,
+        "-c:a", "aac", "-b:a", "192k",
+        "-shortest",
+        "-movflags", "+faststart",
+        caminho_final,
+    ])
+
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return caminho_final

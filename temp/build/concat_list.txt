@@ -1,0 +1,4 @@
+file 'H:\automação\canal_dark_finan-as\temp\build\seg_000.mp4'
+file 'H:\automação\canal_dark_finan-as\temp\build\seg_001.mp4'
+file 'H:\automação\canal_dark_finan-as\temp\build\seg_002.mp4'
+file 'H:\automação\canal_dark_finan-as\temp\build\seg_003.mp4'

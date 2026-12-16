@@ -1,0 +1,695 @@
+{
+  "uploads": {
+    "longo_20261214_003252": {
+      "formato": "longo",
+      "titulo": "A Regra dos 5 Segundos Que Separa Quem Age de Quem Adia",
+      "status": "postado",
+      "youtube_id": "vG8PwsvGkYQ",
+      "url_youtube": "https://youtu.be/vG8PwsvGkYQ",
+      "clipes_ids": [
+        "pixabay_20435",
+        "pixabay_16160",
+        "pixabay_29831",
+        "pixabay_205009",
+        "pixabay_191093",
+        "pixabay_214942",
+        "pixabay_59535",
+        "pixabay_59540",
+        "pixabay_205011",
+        "pixabay_367723",
+        "pixabay_200244",
+        "pixabay_360432",
+        "pixabay_172148",
+        "pixabay_311",
+        "pixabay_82667",
+        "pixabay_153991",
+        "pixabay_149609",
+        "pixabay_212476"
+      ],
+      "atualizado_em": "2026-12-14T00:35:03.216580"
+    },
+    "shorts_20261214_100108": {
+      "formato": "shorts",
+      "titulo": "A Armadilha Silenciosa Que Destrói Seu Patrimônio",
+      "status": "postado",
+      "youtube_id": "7PCKZpeHUWA",
+      "url_youtube": "https://youtu.be/7PCKZpeHUWA",
+      "clipes_ids": [
+        "pixabay_299162",
+        "pixabay_303794",
+        "pixabay_223546",
+        "pixabay_201282",
+        "pixabay_287174",
+        "pixabay_200691",
+        "pixabay_354680",
+        "pixabay_381248"
+      ],
+      "atualizado_em": "2026-12-14T10:01:41.659642"
+    },
+    "shorts_20261214_101610": {
+      "formato": "shorts",
+      "titulo": "A Armadilha Silenciosa Que Destrói Seu Patrimônio",
+      "status": "postado",
+      "youtube_id": "frfJvkuHpn0",
+      "url_youtube": "https://youtu.be/frfJvkuHpn0",
+      "clipes_ids": [
+        "pixabay_129249",
+        "pixabay_221356",
+        "pixabay_129034",
+        "pixabay_272639",
+        "pixabay_23215",
+        "pixabay_293084",
+        "pixabay_7620",
+        "pixabay_59269"
+      ],
+      "atualizado_em": "2026-12-14T10:16:41.848406"
+    },
+    "longo_20261215_073842": {
+      "formato": "longo",
+      "titulo": "O Que os Bancos Não Querem Que Você Saiba Sobre Seu Dinheiro",
+      "status": "postado",
+      "youtube_id": "WDt18zZETIY",
+      "url_youtube": "https://youtu.be/WDt18zZETIY",
+      "clipes_ids": [
+        "pixabay_85778",
+        "pixabay_174473",
+        "pixabay_98151",
+        "pixabay_251066",
+        "pixabay_264535",
+        "pixabay_390432",
+        "pixabay_260580",
+        "pixabay_264525",
+        "pixabay_213422",
+        "pixabay_260582",
+        "pixabay_20171",
+        "pixabay_20169",
+        "pixabay_216957",
+        "pixabay_172612",
+        "pixabay_220942",
+        "pixabay_160699",
+        "pixabay_85781",
+        "pixabay_86394"
+      ],
+      "atualizado_em": "2026-12-15T07:40:24.067923"
+    },
+    "shorts_20261215_100104": {
+      "formato": "shorts",
+      "titulo": "A Armadilha Silenciosa Que Destrói Seu Patrimônio",
+      "status": "postado",
+      "youtube_id": "z4GLgiBinTA",
+      "url_youtube": "https://youtu.be/z4GLgiBinTA",
+      "clipes_ids": [
+        "pixabay_285663",
+        "pixabay_250395",
+        "pixabay_214809",
+        "pixabay_36529",
+        "pixabay_68559",
+        "pixabay_93550",
+        "pixabay_34855",
+        "pixabay_50803"
+      ],
+      "atualizado_em": "2026-12-15T10:01:43.517231"
+    },
+    "shorts_20261215_101600": {
+      "formato": "shorts",
+      "titulo": "A Armadilha Silenciosa Que Destrói Seu Patrimônio",
+      "status": "postado",
+      "youtube_id": "roHHzIsUUnE",
+      "url_youtube": "https://youtu.be/roHHzIsUUnE",
+      "clipes_ids": [
+        "pixabay_145582",
+        "pixabay_92271",
+        "pixabay_211667",
+        "pixabay_216619",
+        "pixabay_206633",
+        "pixabay_39888",
+        "pixabay_23759",
+        "pixabay_208160"
+      ],
+      "atualizado_em": "2026-12-15T10:16:46.544395"
+    },
+    "shorts_20261215_172953": {
+      "formato": "shorts",
+      "titulo": "O Erro de 99 Por Cento Que Engorda os Bancos",
+      "status": "postado",
+      "youtube_id": "Tt8Oa0Q1Oxo",
+      "url_youtube": "https://youtu.be/Tt8Oa0Q1Oxo",
+      "clipes_ids": [
+        "pixabay_215096",
+        "pixabay_345137",
+        "pixabay_363199",
+        "pixabay_205553",
+        "pixabay_26366",
+        "pixabay_204803",
+        "pixabay_169471",
+        "pixabay_2104",
+        "pixabay_13100"
+      ],
+      "atualizado_em": "2026-12-15T17:31:13.997924"
+    }
+  },
+  "clipes_usados": {
+    "pixabay_20435": {
+      "fonte": "pixabay",
+      "id": "20435",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-20435/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_16160": {
+      "fonte": "pixabay",
+      "id": "16160",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-16160/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_29831": {
+      "fonte": "pixabay",
+      "id": "29831",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-29831/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_205009": {
+      "fonte": "pixabay",
+      "id": "205009",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-205009/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_191093": {
+      "fonte": "pixabay",
+      "id": "191093",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-191093/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_214942": {
+      "fonte": "pixabay",
+      "id": "214942",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-214942/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_59535": {
+      "fonte": "pixabay",
+      "id": "59535",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-59535/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_59540": {
+      "fonte": "pixabay",
+      "id": "59540",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-59540/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_205011": {
+      "fonte": "pixabay",
+      "id": "205011",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-205011/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_367723": {
+      "fonte": "pixabay",
+      "id": "367723",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-367723/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_200244": {
+      "fonte": "pixabay",
+      "id": "200244",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-200244/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_360432": {
+      "fonte": "pixabay",
+      "id": "360432",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-360432/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_172148": {
+      "fonte": "pixabay",
+      "id": "172148",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-172148/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_311": {
+      "fonte": "pixabay",
+      "id": "311",
+      "query": "ocean waves storm",
+      "pagina_origem": "https://pixabay.com/videos/id-311/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_82667": {
+      "fonte": "pixabay",
+      "id": "82667",
+      "query": "lone person walking",
+      "pagina_origem": "https://pixabay.com/videos/id-82667/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_153991": {
+      "fonte": "pixabay",
+      "id": "153991",
+      "query": "lone person walking",
+      "pagina_origem": "https://pixabay.com/videos/id-153991/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_149609": {
+      "fonte": "pixabay",
+      "id": "149609",
+      "query": "lone person walking",
+      "pagina_origem": "https://pixabay.com/videos/id-149609/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_212476": {
+      "fonte": "pixabay",
+      "id": "212476",
+      "query": "lone person walking",
+      "pagina_origem": "https://pixabay.com/videos/id-212476/",
+      "usado_em": "2026-12-14T00:35:03.215331"
+    },
+    "pixabay_299162": {
+      "fonte": "pixabay",
+      "id": "299162",
+      "query": "city night timelapse",
+      "pagina_origem": "https://pixabay.com/videos/id-299162/",
+      "usado_em": "2026-12-14T10:01:41.657817"
+    },
+    "pixabay_303794": {
+      "fonte": "pixabay",
+      "id": "303794",
+      "query": "city night timelapse",
+      "pagina_origem": "https://pixabay.com/videos/id-303794/",
+      "usado_em": "2026-12-14T10:01:41.657817"
+    },
+    "pixabay_223546": {
+      "fonte": "pixabay",
+      "id": "223546",
+      "query": "city night timelapse",
+      "pagina_origem": "https://pixabay.com/videos/id-223546/",
+      "usado_em": "2026-12-14T10:01:41.657817"
+    },
+    "pixabay_201282": {
+      "fonte": "pixabay",
+      "id": "201282",
+      "query": "city night timelapse",
+      "pagina_origem": "https://pixabay.com/videos/id-201282/",
+      "usado_em": "2026-12-14T10:01:41.657817"
+    },
+    "pixabay_287174": {
+      "fonte": "pixabay",
+      "id": "287174",
+      "query": "office night",
+      "pagina_origem": "https://pixabay.com/videos/id-287174/",
+      "usado_em": "2026-12-14T10:01:41.657817"
+    },
+    "pixabay_200691": {
+      "fonte": "pixabay",
+      "id": "200691",
+      "query": "office night",
+      "pagina_origem": "https://pixabay.com/videos/id-200691/",
+      "usado_em": "2026-12-14T10:01:41.657817"
+    },
+    "pixabay_354680": {
+      "fonte": "pixabay",
+      "id": "354680",
+      "query": "office night",
+      "pagina_origem": "https://pixabay.com/videos/id-354680/",
+      "usado_em": "2026-12-14T10:01:41.657817"
+    },
+    "pixabay_381248": {
+      "fonte": "pixabay",
+      "id": "381248",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-381248/",
+      "usado_em": "2026-12-14T10:01:41.657817"
+    },
+    "pixabay_129249": {
+      "fonte": "pixabay",
+      "id": "129249",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-129249/",
+      "usado_em": "2026-12-14T10:16:41.846681"
+    },
+    "pixabay_221356": {
+      "fonte": "pixabay",
+      "id": "221356",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-221356/",
+      "usado_em": "2026-12-14T10:16:41.846681"
+    },
+    "pixabay_129034": {
+      "fonte": "pixabay",
+      "id": "129034",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-129034/",
+      "usado_em": "2026-12-14T10:16:41.846681"
+    },
+    "pixabay_272639": {
+      "fonte": "pixabay",
+      "id": "272639",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-272639/",
+      "usado_em": "2026-12-14T10:16:41.846681"
+    },
+    "pixabay_23215": {
+      "fonte": "pixabay",
+      "id": "23215",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-23215/",
+      "usado_em": "2026-12-14T10:16:41.846681"
+    },
+    "pixabay_293084": {
+      "fonte": "pixabay",
+      "id": "293084",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-293084/",
+      "usado_em": "2026-12-14T10:16:41.846681"
+    },
+    "pixabay_7620": {
+      "fonte": "pixabay",
+      "id": "7620",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-7620/",
+      "usado_em": "2026-12-14T10:16:41.846681"
+    },
+    "pixabay_59269": {
+      "fonte": "pixabay",
+      "id": "59269",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-59269/",
+      "usado_em": "2026-12-14T10:16:41.846681"
+    },
+    "pixabay_85778": {
+      "fonte": "pixabay",
+      "id": "85778",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-85778/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_174473": {
+      "fonte": "pixabay",
+      "id": "174473",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-174473/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_98151": {
+      "fonte": "pixabay",
+      "id": "98151",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-98151/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_251066": {
+      "fonte": "pixabay",
+      "id": "251066",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-251066/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_264535": {
+      "fonte": "pixabay",
+      "id": "264535",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-264535/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_390432": {
+      "fonte": "pixabay",
+      "id": "390432",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-390432/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_260580": {
+      "fonte": "pixabay",
+      "id": "260580",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-260580/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_264525": {
+      "fonte": "pixabay",
+      "id": "264525",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-264525/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_213422": {
+      "fonte": "pixabay",
+      "id": "213422",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-213422/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_260582": {
+      "fonte": "pixabay",
+      "id": "260582",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-260582/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_20171": {
+      "fonte": "pixabay",
+      "id": "20171",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-20171/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_20169": {
+      "fonte": "pixabay",
+      "id": "20169",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-20169/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_216957": {
+      "fonte": "pixabay",
+      "id": "216957",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-216957/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_172612": {
+      "fonte": "pixabay",
+      "id": "172612",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-172612/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_220942": {
+      "fonte": "pixabay",
+      "id": "220942",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-220942/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_160699": {
+      "fonte": "pixabay",
+      "id": "160699",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-160699/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_85781": {
+      "fonte": "pixabay",
+      "id": "85781",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-85781/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_86394": {
+      "fonte": "pixabay",
+      "id": "86394",
+      "query": "city skyline night aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-86394/",
+      "usado_em": "2026-12-15T07:40:24.067137"
+    },
+    "pixabay_285663": {
+      "fonte": "pixabay",
+      "id": "285663",
+      "query": "office night",
+      "pagina_origem": "https://pixabay.com/videos/id-285663/",
+      "usado_em": "2026-12-15T10:01:43.516401"
+    },
+    "pixabay_250395": {
+      "fonte": "pixabay",
+      "id": "250395",
+      "query": "office night",
+      "pagina_origem": "https://pixabay.com/videos/id-250395/",
+      "usado_em": "2026-12-15T10:01:43.516401"
+    },
+    "pixabay_214809": {
+      "fonte": "pixabay",
+      "id": "214809",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-214809/",
+      "usado_em": "2026-12-15T10:01:43.516401"
+    },
+    "pixabay_36529": {
+      "fonte": "pixabay",
+      "id": "36529",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-36529/",
+      "usado_em": "2026-12-15T10:01:43.516401"
+    },
+    "pixabay_68559": {
+      "fonte": "pixabay",
+      "id": "68559",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-68559/",
+      "usado_em": "2026-12-15T10:01:43.516401"
+    },
+    "pixabay_93550": {
+      "fonte": "pixabay",
+      "id": "93550",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-93550/",
+      "usado_em": "2026-12-15T10:01:43.516401"
+    },
+    "pixabay_34855": {
+      "fonte": "pixabay",
+      "id": "34855",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-34855/",
+      "usado_em": "2026-12-15T10:01:43.516401"
+    },
+    "pixabay_50803": {
+      "fonte": "pixabay",
+      "id": "50803",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-50803/",
+      "usado_em": "2026-12-15T10:01:43.516401"
+    },
+    "pixabay_145582": {
+      "fonte": "pixabay",
+      "id": "145582",
+      "query": "office night",
+      "pagina_origem": "https://pixabay.com/videos/id-145582/",
+      "usado_em": "2026-12-15T10:16:46.543524"
+    },
+    "pixabay_92271": {
+      "fonte": "pixabay",
+      "id": "92271",
+      "query": "office night",
+      "pagina_origem": "https://pixabay.com/videos/id-92271/",
+      "usado_em": "2026-12-15T10:16:46.543524"
+    },
+    "pixabay_211667": {
+      "fonte": "pixabay",
+      "id": "211667",
+      "query": "city night timelapse",
+      "pagina_origem": "https://pixabay.com/videos/id-211667/",
+      "usado_em": "2026-12-15T10:16:46.543524"
+    },
+    "pixabay_216619": {
+      "fonte": "pixabay",
+      "id": "216619",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-216619/",
+      "usado_em": "2026-12-15T10:16:46.543524"
+    },
+    "pixabay_206633": {
+      "fonte": "pixabay",
+      "id": "206633",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-206633/",
+      "usado_em": "2026-12-15T10:16:46.543524"
+    },
+    "pixabay_39888": {
+      "fonte": "pixabay",
+      "id": "39888",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-39888/",
+      "usado_em": "2026-12-15T10:16:46.543524"
+    },
+    "pixabay_23759": {
+      "fonte": "pixabay",
+      "id": "23759",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-23759/",
+      "usado_em": "2026-12-15T10:16:46.543524"
+    },
+    "pixabay_208160": {
+      "fonte": "pixabay",
+      "id": "208160",
+      "query": "stock chart trading",
+      "pagina_origem": "https://pixabay.com/videos/id-208160/",
+      "usado_em": "2026-12-15T10:16:46.543524"
+    },
+    "pixabay_215096": {
+      "fonte": "pixabay",
+      "id": "215096",
+      "query": "counting money",
+      "pagina_origem": "https://pixabay.com/videos/id-215096/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_345137": {
+      "fonte": "pixabay",
+      "id": "345137",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-345137/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_363199": {
+      "fonte": "pixabay",
+      "id": "363199",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-363199/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_205553": {
+      "fonte": "pixabay",
+      "id": "205553",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-205553/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_26366": {
+      "fonte": "pixabay",
+      "id": "26366",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-26366/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_204803": {
+      "fonte": "pixabay",
+      "id": "204803",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-204803/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_169471": {
+      "fonte": "pixabay",
+      "id": "169471",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-169471/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_2104": {
+      "fonte": "pixabay",
+      "id": "2104",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-2104/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_13100": {
+      "fonte": "pixabay",
+      "id": "13100",
+      "query": "gold coins macro",
+      "pagina_origem": "https://pixabay.com/videos/id-13100/",
+      "usado_em": "2026-12-15T17:31:13.996668"
+    }
+  },
+  "roteiros_usados": [
+    "exemplo_short.txt"
+  ]
+}
