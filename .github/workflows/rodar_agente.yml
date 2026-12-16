@@ -1,0 +1,55 @@
+name: Agente Canal Dark YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "Tipo de vídeo para gerar agora (auto, longo, short)"
+        required: false
+        default: "auto"
+
+permissions:
+  contents: write
+
+jobs:
+  executar-agente:
+    runs-on: ubuntu-latest
+
+    env:
+      TZ: America/Sao_Paulo
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_PRIVACY_STATUS: "public"
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Executar agente
+        run: |
+          MODO="${{ github.event.inputs.modo || 'auto' }}"
+          python main.py --modo "$MODO"
+
+      - name: Salvar historico.json atualizado
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data/historico.json
+          git diff --staged --quiet || git commit -m "Atualiza historico.json [skip ci]"
+          git push
