@@ -182,6 +182,27 @@
         "pixabay_27363"
       ],
       "atualizado_em": "2026-12-16T01:47:52.008016"
+    },
+    "shorts_20261216_100624": {
+      "formato": "shorts",
+      "titulo": "A Inteligência Artificial Que Já Decide O Que Você Vê",
+      "status": "postado",
+      "youtube_id": "r7OvpeadVIM",
+      "url_youtube": "https://youtu.be/r7OvpeadVIM",
+      "clipes_ids": [
+        "pixabay_234918",
+        "pixabay_223892",
+        "pixabay_88139",
+        "pixabay_213801",
+        "pixabay_180776",
+        "pixabay_16163",
+        "pixabay_8451",
+        "pixabay_197",
+        "pixabay_28860",
+        "pixabay_1335",
+        "pixabay_190776"
+      ],
+      "atualizado_em": "2026-12-16T10:07:34.498584"
     }
   },
   "clipes_usados": {
@@ -905,6 +926,83 @@
       "query": "drone flying technology",
       "pagina_origem": "https://pixabay.com/videos/id-27363/",
       "usado_em": "2026-12-16T01:47:52.006667"
+    },
+    "pixabay_234918": {
+      "fonte": "pixabay",
+      "id": "234918",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-234918/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_223892": {
+      "fonte": "pixabay",
+      "id": "223892",
+      "query": "computer chip macro",
+      "pagina_origem": "https://pixabay.com/videos/id-223892/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_88139": {
+      "fonte": "pixabay",
+      "id": "88139",
+      "query": "virtual reality headset",
+      "pagina_origem": "https://pixabay.com/videos/id-88139/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_213801": {
+      "fonte": "pixabay",
+      "id": "213801",
+      "query": "virtual reality headset",
+      "pagina_origem": "https://pixabay.com/videos/id-213801/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_180776": {
+      "fonte": "pixabay",
+      "id": "180776",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-180776/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_16163": {
+      "fonte": "pixabay",
+      "id": "16163",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-16163/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_8451": {
+      "fonte": "pixabay",
+      "id": "8451",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-8451/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_197": {
+      "fonte": "pixabay",
+      "id": "197",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-197/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_28860": {
+      "fonte": "pixabay",
+      "id": "28860",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-28860/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_1335": {
+      "fonte": "pixabay",
+      "id": "1335",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-1335/",
+      "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_190776": {
+      "fonte": "pixabay",
+      "id": "190776",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-190776/",
+      "usado_em": "2026-12-16T10:07:34.497372"
     }
   },
   "roteiros_usados": [
