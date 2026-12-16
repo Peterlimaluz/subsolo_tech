@@ -203,6 +203,27 @@
         "pixabay_190776"
       ],
       "atualizado_em": "2026-12-16T10:07:34.498584"
+    },
+    "shorts_20261216_150614": {
+      "formato": "shorts",
+      "titulo": "O chip invisível que lê sua mente",
+      "status": "postado",
+      "youtube_id": "pATbFep5DwM",
+      "url_youtube": "https://youtu.be/pATbFep5DwM",
+      "clipes_ids": [
+        "pixabay_238823",
+        "pixabay_122355",
+        "pixabay_71457",
+        "pixabay_27091",
+        "pixabay_107425",
+        "pixabay_6378",
+        "pixabay_38057",
+        "pixabay_43559",
+        "pixabay_2336",
+        "pixabay_273927",
+        "pixabay_384849"
+      ],
+      "atualizado_em": "2026-12-16T15:07:15.455850"
     }
   },
   "clipes_usados": {
@@ -1003,6 +1024,83 @@
       "query": "keyboard coding dark",
       "pagina_origem": "https://pixabay.com/videos/id-190776/",
       "usado_em": "2026-12-16T10:07:34.497372"
+    },
+    "pixabay_238823": {
+      "fonte": "pixabay",
+      "id": "238823",
+      "query": "computer chip macro",
+      "pagina_origem": "https://pixabay.com/videos/id-238823/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_122355": {
+      "fonte": "pixabay",
+      "id": "122355",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-122355/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_71457": {
+      "fonte": "pixabay",
+      "id": "71457",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-71457/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_27091": {
+      "fonte": "pixabay",
+      "id": "27091",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-27091/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_107425": {
+      "fonte": "pixabay",
+      "id": "107425",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-107425/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_6378": {
+      "fonte": "pixabay",
+      "id": "6378",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-6378/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_38057": {
+      "fonte": "pixabay",
+      "id": "38057",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-38057/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_43559": {
+      "fonte": "pixabay",
+      "id": "43559",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-43559/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_2336": {
+      "fonte": "pixabay",
+      "id": "2336",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-2336/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_273927": {
+      "fonte": "pixabay",
+      "id": "273927",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-273927/",
+      "usado_em": "2026-12-16T15:07:15.454460"
+    },
+    "pixabay_384849": {
+      "fonte": "pixabay",
+      "id": "384849",
+      "query": "keyboard coding dark",
+      "pagina_origem": "https://pixabay.com/videos/id-384849/",
+      "usado_em": "2026-12-16T15:07:15.454460"
     }
   },
   "roteiros_usados": [
