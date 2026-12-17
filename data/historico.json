@@ -263,6 +263,26 @@
         "pixabay_76395"
       ],
       "atualizado_em": "2026-12-17T10:11:20.324226"
+    },
+    "shorts_20261217_150602": {
+      "formato": "shorts",
+      "titulo": "A falha invisivel no seu celular que grava tudo",
+      "status": "postado",
+      "youtube_id": "YOVoKhLzV98",
+      "url_youtube": "https://youtu.be/YOVoKhLzV98",
+      "clipes_ids": [
+        "pixabay_241218",
+        "pixabay_296958",
+        "pixabay_251601",
+        "pixabay_395266",
+        "pixabay_395264",
+        "pixabay_86867",
+        "pixabay_83870",
+        "pixabay_83866",
+        "pixabay_154835",
+        "pixabay_130652"
+      ],
+      "atualizado_em": "2026-12-17T15:07:19.820350"
     }
   },
   "clipes_usados": {
@@ -1343,6 +1363,76 @@
       "query": "futuristic laboratory technology",
       "pagina_origem": "https://pixabay.com/videos/id-76395/",
       "usado_em": "2026-12-17T10:11:20.322460"
+    },
+    "pixabay_241218": {
+      "fonte": "pixabay",
+      "id": "241218",
+      "query": "virtual reality headset",
+      "pagina_origem": "https://pixabay.com/videos/id-241218/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_296958": {
+      "fonte": "pixabay",
+      "id": "296958",
+      "query": "futuristic lights neon",
+      "pagina_origem": "https://pixabay.com/videos/id-296958/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_251601": {
+      "fonte": "pixabay",
+      "id": "251601",
+      "query": "virtual reality headset",
+      "pagina_origem": "https://pixabay.com/videos/id-251601/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_395266": {
+      "fonte": "pixabay",
+      "id": "395266",
+      "query": "virtual reality headset",
+      "pagina_origem": "https://pixabay.com/videos/id-395266/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_395264": {
+      "fonte": "pixabay",
+      "id": "395264",
+      "query": "virtual reality headset",
+      "pagina_origem": "https://pixabay.com/videos/id-395264/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_86867": {
+      "fonte": "pixabay",
+      "id": "86867",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-86867/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_83870": {
+      "fonte": "pixabay",
+      "id": "83870",
+      "query": "smartphone screen night",
+      "pagina_origem": "https://pixabay.com/videos/id-83870/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_83866": {
+      "fonte": "pixabay",
+      "id": "83866",
+      "query": "smartphone screen night",
+      "pagina_origem": "https://pixabay.com/videos/id-83866/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_154835": {
+      "fonte": "pixabay",
+      "id": "154835",
+      "query": "smartphone screen night",
+      "pagina_origem": "https://pixabay.com/videos/id-154835/",
+      "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_130652": {
+      "fonte": "pixabay",
+      "id": "130652",
+      "query": "smartphone screen night",
+      "pagina_origem": "https://pixabay.com/videos/id-130652/",
+      "usado_em": "2026-12-17T15:07:19.818599"
     }
   },
   "roteiros_usados": [
