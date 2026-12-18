@@ -349,6 +349,27 @@
         "pixabay_42408"
       ],
       "atualizado_em": "2026-12-18T10:11:23.575342"
+    },
+    "shorts_20261218_150606": {
+      "formato": "shorts",
+      "titulo": "Três Ajustes no Wi-Fi do Celular Que Impedem Rastreamento",
+      "status": "postado",
+      "youtube_id": "vNc_ppa9K1o",
+      "url_youtube": "https://youtu.be/vNc_ppa9K1o",
+      "clipes_ids": [
+        "pixabay_148596",
+        "pixabay_57307",
+        "pixabay_47158",
+        "pixabay_215751",
+        "pixabay_2967",
+        "pixabay_36503",
+        "pixabay_377884",
+        "pixabay_130649",
+        "pixabay_4731",
+        "pixabay_121981",
+        "pixabay_385828"
+      ],
+      "atualizado_em": "2026-12-18T15:06:51.469470"
     }
   },
   "clipes_usados": {
@@ -1821,6 +1842,83 @@
       "query": "smartphone screen dark closeup",
       "pagina_origem": "https://pixabay.com/videos/id-42408/",
       "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_148596": {
+      "fonte": "pixabay",
+      "id": "148596",
+      "query": "microchip technology",
+      "pagina_origem": "https://pixabay.com/videos/id-148596/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_57307": {
+      "fonte": "pixabay",
+      "id": "57307",
+      "query": "robot technology dark",
+      "pagina_origem": "https://pixabay.com/videos/id-57307/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_47158": {
+      "fonte": "pixabay",
+      "id": "47158",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-47158/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_215751": {
+      "fonte": "pixabay",
+      "id": "215751",
+      "query": "computer chip macro",
+      "pagina_origem": "https://pixabay.com/videos/id-215751/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_2967": {
+      "fonte": "pixabay",
+      "id": "2967",
+      "query": "data center servers",
+      "pagina_origem": "https://pixabay.com/videos/id-2967/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_36503": {
+      "fonte": "pixabay",
+      "id": "36503",
+      "query": "microchip technology",
+      "pagina_origem": "https://pixabay.com/videos/id-36503/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_377884": {
+      "fonte": "pixabay",
+      "id": "377884",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-377884/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_130649": {
+      "fonte": "pixabay",
+      "id": "130649",
+      "query": "microchip technology",
+      "pagina_origem": "https://pixabay.com/videos/id-130649/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_4731": {
+      "fonte": "pixabay",
+      "id": "4731",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4731/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_121981": {
+      "fonte": "pixabay",
+      "id": "121981",
+      "query": "microchip technology",
+      "pagina_origem": "https://pixabay.com/videos/id-121981/",
+      "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_385828": {
+      "fonte": "pixabay",
+      "id": "385828",
+      "query": "robot technology dark",
+      "pagina_origem": "https://pixabay.com/videos/id-385828/",
+      "usado_em": "2026-12-18T15:06:51.467937"
     }
   },
   "roteiros_usados": [
