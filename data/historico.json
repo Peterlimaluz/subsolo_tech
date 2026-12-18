@@ -304,6 +304,51 @@
         "pixabay_377883"
       ],
       "atualizado_em": "2026-12-17T22:06:46.323885"
+    },
+    "longo_20261218_100722": {
+      "formato": "longo",
+      "titulo": "Como criminosos clonam sua voz com cinco segundos de áudio",
+      "status": "postado",
+      "youtube_id": "FeD7qdbH1Fs",
+      "url_youtube": "https://youtu.be/FeD7qdbH1Fs",
+      "clipes_ids": [
+        "pixabay_27228",
+        "pixabay_13462",
+        "pixabay_122748",
+        "pixabay_8573",
+        "pixabay_13461",
+        "pixabay_141482",
+        "pixabay_18031",
+        "pixabay_32443",
+        "pixabay_33517",
+        "pixabay_15153",
+        "pixabay_204421",
+        "pixabay_15793",
+        "pixabay_26619",
+        "pixabay_47215",
+        "pixabay_13370",
+        "pixabay_130648",
+        "pixabay_47220",
+        "pixabay_37690",
+        "pixabay_47219",
+        "pixabay_18032",
+        "pixabay_88686",
+        "pixabay_88223",
+        "pixabay_124090",
+        "pixabay_47221",
+        "pixabay_129288",
+        "pixabay_129291",
+        "pixabay_130647",
+        "pixabay_8501",
+        "pixabay_16858",
+        "pixabay_47216",
+        "pixabay_16261",
+        "pixabay_27594",
+        "pixabay_349089",
+        "pixabay_47217",
+        "pixabay_42408"
+      ],
+      "atualizado_em": "2026-12-18T10:11:23.575342"
     }
   },
   "clipes_usados": {
@@ -1531,6 +1576,251 @@
       "query": "server room lights",
       "pagina_origem": "https://pixabay.com/videos/id-377883/",
       "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_27228": {
+      "fonte": "pixabay",
+      "id": "27228",
+      "query": "coding computer monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-27228/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_13462": {
+      "fonte": "pixabay",
+      "id": "13462",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-13462/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_122748": {
+      "fonte": "pixabay",
+      "id": "122748",
+      "query": "coding computer monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-122748/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_8573": {
+      "fonte": "pixabay",
+      "id": "8573",
+      "query": "futuristic laboratory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-8573/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_13461": {
+      "fonte": "pixabay",
+      "id": "13461",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-13461/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_141482": {
+      "fonte": "pixabay",
+      "id": "141482",
+      "query": "futuristic laboratory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-141482/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_18031": {
+      "fonte": "pixabay",
+      "id": "18031",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-18031/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_32443": {
+      "fonte": "pixabay",
+      "id": "32443",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-32443/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_33517": {
+      "fonte": "pixabay",
+      "id": "33517",
+      "query": "coding computer monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-33517/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_15153": {
+      "fonte": "pixabay",
+      "id": "15153",
+      "query": "futuristic laboratory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-15153/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_204421": {
+      "fonte": "pixabay",
+      "id": "204421",
+      "query": "smartphone screen dark closeup",
+      "pagina_origem": "https://pixabay.com/videos/id-204421/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_15793": {
+      "fonte": "pixabay",
+      "id": "15793",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-15793/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_26619": {
+      "fonte": "pixabay",
+      "id": "26619",
+      "query": "smartphone screen dark closeup",
+      "pagina_origem": "https://pixabay.com/videos/id-26619/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_47215": {
+      "fonte": "pixabay",
+      "id": "47215",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-47215/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_13370": {
+      "fonte": "pixabay",
+      "id": "13370",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-13370/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_130648": {
+      "fonte": "pixabay",
+      "id": "130648",
+      "query": "futuristic laboratory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-130648/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_47220": {
+      "fonte": "pixabay",
+      "id": "47220",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-47220/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_37690": {
+      "fonte": "pixabay",
+      "id": "37690",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-37690/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_47219": {
+      "fonte": "pixabay",
+      "id": "47219",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-47219/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_18032": {
+      "fonte": "pixabay",
+      "id": "18032",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-18032/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_88686": {
+      "fonte": "pixabay",
+      "id": "88686",
+      "query": "smartphone screen dark closeup",
+      "pagina_origem": "https://pixabay.com/videos/id-88686/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_88223": {
+      "fonte": "pixabay",
+      "id": "88223",
+      "query": "futuristic laboratory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-88223/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_124090": {
+      "fonte": "pixabay",
+      "id": "124090",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-124090/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_47221": {
+      "fonte": "pixabay",
+      "id": "47221",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-47221/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_129288": {
+      "fonte": "pixabay",
+      "id": "129288",
+      "query": "futuristic laboratory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-129288/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_129291": {
+      "fonte": "pixabay",
+      "id": "129291",
+      "query": "futuristic laboratory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-129291/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_130647": {
+      "fonte": "pixabay",
+      "id": "130647",
+      "query": "futuristic laboratory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-130647/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_8501": {
+      "fonte": "pixabay",
+      "id": "8501",
+      "query": "smartphone screen dark closeup",
+      "pagina_origem": "https://pixabay.com/videos/id-8501/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_16858": {
+      "fonte": "pixabay",
+      "id": "16858",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-16858/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_47216": {
+      "fonte": "pixabay",
+      "id": "47216",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-47216/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_16261": {
+      "fonte": "pixabay",
+      "id": "16261",
+      "query": "server room data center",
+      "pagina_origem": "https://pixabay.com/videos/id-16261/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_27594": {
+      "fonte": "pixabay",
+      "id": "27594",
+      "query": "robot arm factory technology",
+      "pagina_origem": "https://pixabay.com/videos/id-27594/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_349089": {
+      "fonte": "pixabay",
+      "id": "349089",
+      "query": "server room data center",
+      "pagina_origem": "https://pixabay.com/videos/id-349089/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_47217": {
+      "fonte": "pixabay",
+      "id": "47217",
+      "query": "computer motherboard hardware",
+      "pagina_origem": "https://pixabay.com/videos/id-47217/",
+      "usado_em": "2026-12-18T10:11:23.573209"
+    },
+    "pixabay_42408": {
+      "fonte": "pixabay",
+      "id": "42408",
+      "query": "smartphone screen dark closeup",
+      "pagina_origem": "https://pixabay.com/videos/id-42408/",
+      "usado_em": "2026-12-18T10:11:23.573209"
     }
   },
   "roteiros_usados": [
