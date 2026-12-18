@@ -83,6 +83,26 @@ def formatar_metadados(
     }
 
 
+def enviar_thumbnail_youtube(video_id: str, caminho_thumb: str) -> bool:
+    """Aplica thumbnail customizada em vídeos longos (requer conta verificada por SMS no YouTube)."""
+    if not video_id or not caminho_thumb or not os.path.exists(caminho_thumb):
+        return False
+    try:
+        youtube = _obter_servico_youtube()
+        youtube.thumbnails().set(
+            videoId=video_id,
+            media_body=MediaFileUpload(caminho_thumb, mimetype="image/jpeg"),
+        ).execute()
+        print("    [OK] Thumbnail personalizada aplicada com sucesso!")
+        return True
+    except HttpError as e:
+        print(f"    [AVISO] Thumbnail ignorada (verifique o telefone do canal no YouTube Studio): {e}")
+        return False
+    except Exception as e:
+        print(f"    [AVISO] Falha ao enviar thumbnail: {e}")
+        return False
+
+
 def fazer_upload_youtube(
     caminho_arquivo: str,
     titulo: str,
@@ -90,10 +110,10 @@ def fazer_upload_youtube(
     tags: list[str] | None = None,
     eh_short: bool = True,
     cfg: dict | None = None,
+    caminho_thumb: str | None = None,
 ) -> str | None:
     """
-    Envia o vídeo para o YouTube via upload resumível e retorna o video_id.
-    Retorna None em caso de erro de cota ou falha na API.
+    Envia o vídeo para o YouTube via upload resumível e aplica a thumbnail (se longo).
     """
     youtube = _obter_servico_youtube()
     body = formatar_metadados(titulo, descricao, tags or [], eh_short, cfg=cfg)
@@ -120,6 +140,10 @@ def fazer_upload_youtube(
 
         video_id = response.get("id")
         print(f"    Publicado com sucesso! https://youtu.be/{video_id}")
+
+        if not eh_short and caminho_thumb:
+            enviar_thumbnail_youtube(video_id, caminho_thumb)
+
         return video_id
 
     except HttpError as e:

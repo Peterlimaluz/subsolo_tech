@@ -1,50 +1,75 @@
 {
   "canal": {
     "nome": "Subsolo Tech",
-    "nicho": "tecnologia_gadgets_e_inteligencia_artificial",
+    "nicho": "tecnologia_privacidade_digital_inteligencia_artificial_e_hardware",
     "categoria_youtube": "28",
     "idioma": "pt-BR",
     "privacidade_padrao": "public"
   },
   "limites": {
     "max_longos_dia": 1,
-    "max_shorts_dia": 2,
-    "max_uploads_por_execucao": 1
+    "max_shorts_dia": 2
   },
   "captura": {
     "fontes": [
+      "pexels",
       "pixabay"
     ],
     "queries_longo": [
       "microchip circuit board macro",
       "server room data center",
       "robot arm factory technology",
-      "smartphone hardware closeup",
-      "computer hardware motherboard",
-      "cyberpunk neon city night",
+      "smartphone screen dark closeup",
+      "computer motherboard hardware",
+      "coding computer monitor dark",
       "futuristic laboratory technology",
-      "drone flying technology"
+      "fiber optic cables light"
     ],
     "queries_short": [
-      "circuit board dark",
+      "circuit board macro",
       "server room lights",
       "robot technology dark",
-      "smartphone screen night",
+      "smartphone dark screen",
       "computer chip macro",
-      "futuristic lights neon",
-      "keyboard coding dark",
-      "virtual reality headset"
+      "coding keyboard dark",
+      "data center servers",
+      "microchip technology"
+    ],
+    "tags_obrigatorias": [
+      "technology",
+      "computer",
+      "circuit",
+      "chip",
+      "microchip",
+      "server",
+      "data",
+      "robot",
+      "smartphone",
+      "phone",
+      "code",
+      "coding",
+      "hardware",
+      "cyber",
+      "digital"
+    ],
+    "tags_bloqueadas_extras": [
+      "fireplace",
+      "painting",
+      "interior",
+      "furniture",
+      "house",
+      "home decor"
     ],
     "duracao_min_clipe_seg": 5,
     "largura_min_px": 720
   },
   "edicao": {
     "fps": 30,
-    "duracao_corte_longo_seg": 5,
-    "qtd_clipes_longo": 18,
-    "duracao_corte_short_seg": 4,
-    "qtd_clipes_short": 8,
-    "filtro_cor": "eq=contrast=1.12:brightness=-0.02:saturation=1.12",
+    "duracao_corte_longo_seg": 4.5,
+    "qtd_clipes_longo": 20,
+    "duracao_corte_short_seg": 3.5,
+    "qtd_clipes_short": 9,
+    "filtro_cor": "eq=contrast=1.14:brightness=-0.02:saturation=1.12",
     "aplicar_vinheta": true,
     "fator_velocidade": 1.03,
     "marca_dagua": "assets/logo.png",
@@ -60,35 +85,53 @@
   "legendas": {
     "ativar": true,
     "fonte": "DejaVu Sans",
-    "tamanho_short": 62,
-    "tamanho_longo": 48,
-    "max_palavras_short": 4,
+    "tamanho_short": 84,
+    "tamanho_longo": 56,
+    "max_palavras_short": 3,
     "max_palavras_longo": 6,
     "caixa_alta_short": true,
+    "karaoke_short": true,
     "cor_primaria": "&H00FFFFFF",
+    "cor_destaque": "&H00FFEA00",
     "cor_contorno": "&H00000000",
-    "margem_inferior_short": 280,
-    "margem_inferior_longo": 70
+    "margem_inferior_short": 620,
+    "margem_inferior_longo": 90
+  },
+  "thumbnail": {
+    "cor_destaque": "#00E5FF",
+    "selo": "SUBSOLO TECH"
+  },
+  "roteiro": {
+    "diretrizes": "Fale de tecnologia real, privacidade digital, segurança no celular e IA de forma prática e verificável. Sempre cite recursos, protocolos ou configurações reais (ex: Wi-Fi público, rastreamento por Bluetooth/UWB, permissões em segundo plano no Android/iOS, chips de 2nm, deepfakes de voz). NUNCA invente 'chips invisíveis que leem mentes' ou ficção científica disfarçada de notícia.",
+    "exemplos_titulo": [
+      "3 Permissões no Android Que Drenam Sua Bateria em Segundo Plano",
+      "Como Golpistas Clonam Sua Voz com Apenas 5 Segundos de Áudio",
+      "Por Que Você Nunca Deveria Usar Carregadores USB Públicos"
+    ],
+    "palavras_evitar_titulo": [
+      "oculto",
+      "oculta",
+      "secreto",
+      "secreta",
+      "invisivel",
+      "misterioso"
+    ]
   },
   "metadados": {
-    "titulo_padrao_longo": "A Tecnologia Oculta Que Está Mudando o Mundo Sem Você Perceber",
-    "titulo_padrao_short": "O Gadget Secreto Que Pouca Gente Conhece",
-    "descricao_rodape": "Inscreva-se no Subsolo Tech para descobrir bastidores da tecnologia, gadgets surpreendentes, inteligência artificial e inovações que moldam o futuro.",
-    "tags_base": [
-      "tecnologia",
-      "gadgets",
-      "inteligência artificial",
-      "inovação",
-      "tech",
-      "curiosidades tech",
-      "subsolo tech",
-      "futuro"
-    ],
+    "descricao_rodape": "Inscreva-se no Subsolo Tech para acompanhar os bastidores da tecnologia, segurança digital, hardware e inteligência artificial.",
     "hashtags_shorts": [
       "#Shorts",
       "#tecnologia",
-      "#gadgets",
+      "#segurancadigital",
       "#tech"
+    ],
+    "tags_base": [
+      "subsolo tech",
+      "tecnologia",
+      "inteligencia artificial",
+      "privacidade digital",
+      "celular",
+      "seguranca"
     ]
   }
 }

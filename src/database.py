@@ -1,8 +1,18 @@
 import json
 import os
+import re
+import unicodedata
 from datetime import datetime
 
 DB_PATH = os.path.join("data", "historico.json")
+
+
+def _normalizar_titulo(titulo: str) -> str:
+    texto = (titulo or "").lower()
+    texto = re.sub(r"#shorts?", "", texto)
+    texto = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode("ascii")
+    texto = re.sub(r"[^a-z0-9]+", " ", texto).strip()
+    return texto
 
 
 def _estrutura_inicial() -> dict:
@@ -71,7 +81,7 @@ def registrar_roteiro_usado(nome_arquivo: str, db_path: str = DB_PATH):
         salvar_historico(dados, db_path)
 
 
-def listar_titulos_recentes(limite: int = 20, db_path: str = DB_PATH) -> list[str]:
+def listar_titulos_recentes(limite: int = 30, db_path: str = DB_PATH) -> list[str]:
     """Retorna os últimos títulos publicados para evitar repetição na geração automática."""
     dados = carregar_historico(db_path)
     itens = sorted(
@@ -80,6 +90,21 @@ def listar_titulos_recentes(limite: int = 20, db_path: str = DB_PATH) -> list[st
     )
     titulos = [item.get("titulo", "").strip() for item in itens if item.get("titulo")]
     return titulos[-limite:]
+
+
+def titulo_ja_usado(titulo: str, db_path: str = DB_PATH) -> bool:
+    """Bloqueia upload se um título igual (ou quase idêntico) já foi postado antes."""
+    alvo = _normalizar_titulo(titulo)
+    if not alvo:
+        return False
+    dados = carregar_historico(db_path)
+    for item in dados.get("uploads", {}).values():
+        if item.get("status") != "postado":
+            continue
+        existente = _normalizar_titulo(item.get("titulo", ""))
+        if existente and existente == alvo:
+            return True
+    return False
 
 
 def registrar_upload(

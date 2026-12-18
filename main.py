@@ -13,9 +13,11 @@ from src.database import (
     registrar_roteiro_usado,
     registrar_upload,
     roteiro_ja_usado,
+    titulo_ja_usado,
 )
 from src.capturador_midia import capturar_clipes
 from src.gerador_roteiro import gerar_roteiro_automatico
+from src.gerador_thumb import gerar_thumbnail_longo
 from src.legendador import _obter_duracao_audio, gerar_narracao_e_legenda
 from src.transformador_video import montar_video_unico
 from src.analisador_video import analisar_video
@@ -87,7 +89,7 @@ def _decidir_proximo_formato(cfg: dict, modo: str) -> str | None:
 def executar_agente(modo: str = "auto", dry_run: bool = False):
     cfg = carregar_config()
     canal_nome = cfg["canal"]["nome"]
-    print(f"[INÍCIO] Canal: {canal_nome} | Nicho: {cfg['canal']['nicho']} | Modo: {modo}")
+    print(f"[INÍCIO v2] Canal: {canal_nome} | Nicho: {cfg['canal']['nicho']} | Modo: {modo}")
 
     formato = _decidir_proximo_formato(cfg, modo)
     if not formato:
@@ -95,31 +97,41 @@ def executar_agente(modo: str = "auto", dry_run: bool = False):
         return
 
     try:
-        # 1. Obtém roteiro: primeiro tenta .txt local; se acabou, gera automaticamente via Gemini API
+        descricao_unica = None
+        texto_thumb = None
         nome_roteiro, titulo, texto_narracao = _selecionar_roteiro_local(cfg, formato)
         if not texto_narracao:
-            print(" -> Sem roteiro .txt pendente; gerando roteiro e título únicos via Gemini API...")
-            titulos_recentes = listar_titulos_recentes(limite=20)
-            titulo, texto_narracao = gerar_roteiro_automatico(
-                cfg, formato=formato, titulos_ja_usados=titulos_recentes
-            )
+            print(" -> Gerando título, descrição, texto de capa e roteiro únicos (Gemini + fallback Groq)...")
+            titulos_recentes = listar_titulos_recentes(limite=30)
+            for tentativa_uniq in range(2):
+                titulo, texto_narracao, descricao_unica, texto_thumb = gerar_roteiro_automatico(
+                    cfg, formato=formato, titulos_ja_usados=titulos_recentes
+                )
+                if titulo and not titulo_ja_usado(titulo):
+                    break
+                if titulo:
+                    print(f"    [AVISO] Título repetido detectado ('{titulo}'). Solicitando novo tema...")
+                    titulos_recentes.append(titulo)
+                    titulo = None
 
-        # Trava de segurança: nunca sobe vídeo mudo, sem legenda e com título repetido
         if not texto_narracao or not titulo:
             print(
-                "[BLOQUEADO] Nenhum roteiro disponível (nem .txt novo em content/roteiros/ "
-                "nem GEMINI_API_KEY configurada). Upload cancelado para evitar vídeo mudo/repetido."
+                "[BLOQUEADO] Nenhum roteiro único disponível (verifique GEMINI_API_KEY / GROQ_API_KEY). "
+                "Upload cancelado para evitar vídeo mudo ou repetido."
             )
+            return
+
+        if titulo_ja_usado(titulo):
+            print(f"[BLOQUEADO] Título '{titulo}' já foi publicado anteriormente. Upload cancelado.")
             return
 
         print(f" -> Título definido: {titulo}")
 
-        # 2. Gera narração e legenda .ass PRIMEIRO para saber a duração exata do áudio
         os.makedirs(TEMP_DIR, exist_ok=True)
         audio_tmp = os.path.join(TEMP_DIR, "narracao.mp3")
         ass_tmp = os.path.join(TEMP_DIR, "legenda.ass")
         voz = cfg.get("narracao", {}).get("voz_edge_tts", "pt-BR-AntonioNeural")
-        print(f" -> Gerando narração ({voz}) e legenda sincronizada...")
+        print(f" -> Gerando narração ({voz}) e legenda v2...")
         caminho_narracao, caminho_legenda = gerar_narracao_e_legenda(
             texto=texto_narracao,
             caminho_audio=audio_tmp,
@@ -138,17 +150,14 @@ def executar_agente(modo: str = "auto", dry_run: bool = False):
             if formato == "shorts"
             else edicao["duracao_corte_longo_seg"]
         )
-        # Calcula clipes exatos para cobrir toda a narração sem cortar a fala no final
         qtd_clipes_necessarios = max(4, math.ceil(duracao_audio / duracao_corte) + 1)
         print(f" -> Duração da narração: {duracao_audio:.1f}s | Clipes necessários: {qtd_clipes_necessarios}")
 
-        # 3. Captura clipes livres de direitos suficientes para a duração real do áudio
         clipes = capturar_clipes(cfg, formato=formato, qtd_desejada=qtd_clipes_necessarios)
         if not clipes:
-            print("[ERRO] Nenhum clipe encontrado. Verifique PIXABAY_API_KEY / PEXELS_API_KEY.")
+            print("[ERRO] Nenhum clipe aprovado no filtro visual. Verifique PEXELS_API_KEY / PIXABAY_API_KEY.")
             return
 
-        # 4. Montagem, transformação única e queima de legendas com FFmpeg
         producao_id = f"{formato}_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
         saida_final = os.path.join(TEMP_DIR, f"{producao_id}.mp4")
         print(f" -> Montando vídeo único ({formato.upper()}) com {len(clipes)} clipes...")
@@ -168,16 +177,28 @@ def executar_agente(modo: str = "auto", dry_run: bool = False):
             f"Formato detectado: {info_video['formato'].upper()}"
         )
 
-        # 5. Metadados dinâmicos do nicho
+        caminho_thumb = None
+        if not info_video["eh_short"] and clipes:
+            thumb_tmp = os.path.join(TEMP_DIR, f"{producao_id}_thumb.jpg")
+            caminho_thumb = gerar_thumbnail_longo(
+                caminho_clipe_base=clipes[0]["caminho_local"],
+                texto_thumb=texto_thumb or " ".join(titulo.split()[:3]),
+                caminho_saida=thumb_tmp,
+                cfg=cfg,
+            )
+            if caminho_thumb:
+                print(f" -> Thumbnail automática gerada: {caminho_thumb}")
+
         meta_cfg = cfg["metadados"]
-        descricao = f"{titulo}\n\n{meta_cfg.get('descricao_rodape', '')}".strip()
+        corpo_desc = descricao_unica if descricao_unica else titulo
+        rodape = meta_cfg.get("descricao_rodape", "").strip()
+        descricao = f"{corpo_desc}\n\n{rodape}".strip()
         tags = list(meta_cfg.get("tags_base", []))
 
         if dry_run:
             print(f"[DRY-RUN] Vídeo gerado em {saida_final}. Upload no YouTube ignorado.")
             return
 
-        # 6. Upload no YouTube
         yt_id = fazer_upload_youtube(
             caminho_arquivo=saida_final,
             titulo=titulo,
@@ -185,6 +206,7 @@ def executar_agente(modo: str = "auto", dry_run: bool = False):
             tags=tags,
             eh_short=info_video["eh_short"],
             cfg=cfg,
+            caminho_thumb=caminho_thumb,
         )
 
         clipes_ids = [f"{c['fonte']}_{c['id']}" for c in clipes]
@@ -215,7 +237,7 @@ def executar_agente(modo: str = "auto", dry_run: bool = False):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Agente autônomo de canal dark para YouTube")
+    parser = argparse.ArgumentParser(description="Agente autônomo v2 de canal dark para YouTube")
     parser.add_argument("--modo", choices=["auto", "longo", "short"], default="auto")
     parser.add_argument("--dry-run", action="store_true", help="Gera o vídeo local sem subir ao YouTube")
     args = parser.parse_args()
