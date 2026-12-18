@@ -283,6 +283,27 @@
         "pixabay_130652"
       ],
       "atualizado_em": "2026-12-17T15:07:19.820350"
+    },
+    "shorts_20261217_220600": {
+      "formato": "shorts",
+      "titulo": "O modo oculto do seu celular que esgota a bateria e monitora sua vida",
+      "status": "postado",
+      "youtube_id": "xlyEGYyZuOo",
+      "url_youtube": "https://youtu.be/xlyEGYyZuOo",
+      "clipes_ids": [
+        "pixabay_268727",
+        "pixabay_162880",
+        "pixabay_336074",
+        "pixabay_20267",
+        "pixabay_377882",
+        "pixabay_154140",
+        "pixabay_377880",
+        "pixabay_14906",
+        "pixabay_1630",
+        "pixabay_1191",
+        "pixabay_377883"
+      ],
+      "atualizado_em": "2026-12-17T22:06:46.323885"
     }
   },
   "clipes_usados": {
@@ -1433,6 +1454,83 @@
       "query": "smartphone screen night",
       "pagina_origem": "https://pixabay.com/videos/id-130652/",
       "usado_em": "2026-12-17T15:07:19.818599"
+    },
+    "pixabay_268727": {
+      "fonte": "pixabay",
+      "id": "268727",
+      "query": "futuristic lights neon",
+      "pagina_origem": "https://pixabay.com/videos/id-268727/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_162880": {
+      "fonte": "pixabay",
+      "id": "162880",
+      "query": "futuristic lights neon",
+      "pagina_origem": "https://pixabay.com/videos/id-162880/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_336074": {
+      "fonte": "pixabay",
+      "id": "336074",
+      "query": "futuristic lights neon",
+      "pagina_origem": "https://pixabay.com/videos/id-336074/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_20267": {
+      "fonte": "pixabay",
+      "id": "20267",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-20267/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_377882": {
+      "fonte": "pixabay",
+      "id": "377882",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-377882/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_154140": {
+      "fonte": "pixabay",
+      "id": "154140",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-154140/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_377880": {
+      "fonte": "pixabay",
+      "id": "377880",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-377880/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_14906": {
+      "fonte": "pixabay",
+      "id": "14906",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-14906/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_1630": {
+      "fonte": "pixabay",
+      "id": "1630",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-1630/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_1191": {
+      "fonte": "pixabay",
+      "id": "1191",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-1191/",
+      "usado_em": "2026-12-17T22:06:46.322581"
+    },
+    "pixabay_377883": {
+      "fonte": "pixabay",
+      "id": "377883",
+      "query": "server room lights",
+      "pagina_origem": "https://pixabay.com/videos/id-377883/",
+      "usado_em": "2026-12-17T22:06:46.322581"
     }
   },
   "roteiros_usados": [
