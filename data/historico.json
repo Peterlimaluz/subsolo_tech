@@ -370,6 +370,27 @@
         "pixabay_385828"
       ],
       "atualizado_em": "2026-12-18T15:06:51.469470"
+    },
+    "shorts_20261218_220551": {
+      "formato": "shorts",
+      "titulo": "Cuidado com Carregadores USB Públicos em Aeroportos e Shoppings",
+      "status": "postado",
+      "youtube_id": "lt3zexzuFjw",
+      "url_youtube": "https://youtu.be/lt3zexzuFjw",
+      "clipes_ids": [
+        "pixabay_10448",
+        "pixabay_144414",
+        "pixabay_133318",
+        "pixabay_48303",
+        "pixabay_215189",
+        "pixabay_19627",
+        "pixabay_42305",
+        "pixabay_26537",
+        "pixabay_60574",
+        "pixabay_307864",
+        "pixabay_2988"
+      ],
+      "atualizado_em": "2026-12-18T22:07:09.142389"
     }
   },
   "clipes_usados": {
@@ -1919,6 +1940,83 @@
       "query": "robot technology dark",
       "pagina_origem": "https://pixabay.com/videos/id-385828/",
       "usado_em": "2026-12-18T15:06:51.467937"
+    },
+    "pixabay_10448": {
+      "fonte": "pixabay",
+      "id": "10448",
+      "query": "circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-10448/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_144414": {
+      "fonte": "pixabay",
+      "id": "144414",
+      "query": "circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-144414/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_133318": {
+      "fonte": "pixabay",
+      "id": "133318",
+      "query": "computer chip macro",
+      "pagina_origem": "https://pixabay.com/videos/id-133318/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_48303": {
+      "fonte": "pixabay",
+      "id": "48303",
+      "query": "circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-48303/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_215189": {
+      "fonte": "pixabay",
+      "id": "215189",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-215189/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_19627": {
+      "fonte": "pixabay",
+      "id": "19627",
+      "query": "microchip technology",
+      "pagina_origem": "https://pixabay.com/videos/id-19627/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_42305": {
+      "fonte": "pixabay",
+      "id": "42305",
+      "query": "computer chip macro",
+      "pagina_origem": "https://pixabay.com/videos/id-42305/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_26537": {
+      "fonte": "pixabay",
+      "id": "26537",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-26537/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_60574": {
+      "fonte": "pixabay",
+      "id": "60574",
+      "query": "circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-60574/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_307864": {
+      "fonte": "pixabay",
+      "id": "307864",
+      "query": "robot technology dark",
+      "pagina_origem": "https://pixabay.com/videos/id-307864/",
+      "usado_em": "2026-12-18T22:07:09.140017"
+    },
+    "pixabay_2988": {
+      "fonte": "pixabay",
+      "id": "2988",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-2988/",
+      "usado_em": "2026-12-18T22:07:09.140017"
     }
   },
   "roteiros_usados": [
