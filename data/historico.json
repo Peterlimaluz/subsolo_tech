@@ -430,6 +430,27 @@
         "pixabay_3372"
       ],
       "atualizado_em": "2026-12-19T10:09:43.901775"
+    },
+    "shorts_20261219_150556": {
+      "formato": "shorts",
+      "titulo": "Três Permissões no Android Que Rastreiam Sua Localização",
+      "status": "postado",
+      "youtube_id": "XSvzeUp7cw0",
+      "url_youtube": "https://youtu.be/XSvzeUp7cw0",
+      "clipes_ids": [
+        "pixabay_192778",
+        "pixabay_135069",
+        "pixabay_143859",
+        "pixabay_39930",
+        "pixabay_3593",
+        "pixabay_149",
+        "pixabay_78640",
+        "pixabay_110248",
+        "pixabay_136260",
+        "pixabay_22355",
+        "pixabay_26732"
+      ],
+      "atualizado_em": "2026-12-19T15:06:43.111985"
     }
   },
   "clipes_usados": {
@@ -2259,6 +2280,83 @@
       "query": "robot arm factory technology",
       "pagina_origem": "https://pixabay.com/videos/id-3372/",
       "usado_em": "2026-12-19T10:09:43.899706"
+    },
+    "pixabay_192778": {
+      "fonte": "pixabay",
+      "id": "192778",
+      "query": "computer chip macro",
+      "pagina_origem": "https://pixabay.com/videos/id-192778/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_135069": {
+      "fonte": "pixabay",
+      "id": "135069",
+      "query": "circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-135069/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_143859": {
+      "fonte": "pixabay",
+      "id": "143859",
+      "query": "robot technology dark",
+      "pagina_origem": "https://pixabay.com/videos/id-143859/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_39930": {
+      "fonte": "pixabay",
+      "id": "39930",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-39930/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_3593": {
+      "fonte": "pixabay",
+      "id": "3593",
+      "query": "robot technology dark",
+      "pagina_origem": "https://pixabay.com/videos/id-3593/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_149": {
+      "fonte": "pixabay",
+      "id": "149",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-149/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_78640": {
+      "fonte": "pixabay",
+      "id": "78640",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-78640/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_110248": {
+      "fonte": "pixabay",
+      "id": "110248",
+      "query": "robot technology dark",
+      "pagina_origem": "https://pixabay.com/videos/id-110248/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_136260": {
+      "fonte": "pixabay",
+      "id": "136260",
+      "query": "computer chip macro",
+      "pagina_origem": "https://pixabay.com/videos/id-136260/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_22355": {
+      "fonte": "pixabay",
+      "id": "22355",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-22355/",
+      "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_26732": {
+      "fonte": "pixabay",
+      "id": "26732",
+      "query": "coding keyboard dark",
+      "pagina_origem": "https://pixabay.com/videos/id-26732/",
+      "usado_em": "2026-12-19T15:06:43.110172"
     }
   },
   "roteiros_usados": [
