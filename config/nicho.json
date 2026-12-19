@@ -1,7 +1,7 @@
 {
   "canal": {
     "nome": "Subsolo Tech",
-    "nicho": "tecnologia_privacidade_digital_inteligencia_artificial_e_hardware",
+    "nicho": "tecnologia_privacidade_digital_seguranca_no_celular_inteligencia_artificial_e_hardware",
     "categoria_youtube": "28",
     "idioma": "pt-BR",
     "privacidade_padrao": "public"
@@ -16,66 +16,91 @@
       "pixabay"
     ],
     "queries_longo": [
-      "microchip circuit board macro",
-      "server room data center",
-      "robot arm factory technology",
-      "smartphone screen dark closeup",
-      "computer motherboard hardware",
-      "coding computer monitor dark",
-      "futuristic laboratory technology",
-      "fiber optic cables light"
+      "microchip circuit board macro dark",
+      "server room data center rack lights",
+      "programming code monitor screen dark",
+      "cybersecurity hacker typing laptop dark",
+      "smartphone screen dark night hands",
+      "computer motherboard cpu hardware closeup",
+      "fiber optic cables glowing dark",
+      "robotic arm industrial factory dark",
+      "network cables switch server rack",
+      "futuristic ai hologram data dark"
     ],
     "queries_short": [
-      "circuit board macro",
-      "server room lights",
-      "robot technology dark",
-      "smartphone dark screen",
-      "computer chip macro",
-      "coding keyboard dark",
-      "data center servers",
-      "microchip technology"
+      "microchip circuit board macro",
+      "server room lights dark",
+      "coding screen monitor dark",
+      "smartphone screen night dark",
+      "computer motherboard hardware macro",
+      "hacker laptop typing dark",
+      "fiber optic lights dark",
+      "robot technology dark lab"
     ],
     "tags_obrigatorias": [
-      "technology",
-      "computer",
       "circuit",
-      "chip",
       "microchip",
+      "motherboard",
       "server",
-      "data",
-      "robot",
-      "smartphone",
-      "phone",
-      "code",
-      "coding",
-      "hardware",
+      "datacenter",
       "cyber",
-      "digital"
+      "hacker",
+      "coding",
+      "code",
+      "smartphone",
+      "screen",
+      "robot",
+      "fiber",
+      "keyboard",
+      "hardware",
+      "cpu",
+      "computer",
+      "laptop"
     ],
     "tags_bloqueadas_extras": [
+      "fire",
+      "flame",
+      "windmill",
+      "wind turbine",
+      "solar",
+      "park",
+      "grass",
+      "smiling",
+      "laughing",
+      "happy",
+      "picnic",
+      "cookie",
+      "coffee",
+      "marshmallow",
       "fireplace",
+      "living room",
       "painting",
       "interior",
       "furniture",
       "house",
-      "home decor"
+      "home decor",
+      "nature",
+      "sunset",
+      "call center",
+      "headset",
+      "customer service"
     ],
     "duracao_min_clipe_seg": 5,
     "largura_min_px": 720
   },
   "edicao": {
     "fps": 30,
-    "duracao_corte_longo_seg": 4.5,
-    "qtd_clipes_longo": 20,
-    "duracao_corte_short_seg": 3.5,
-    "qtd_clipes_short": 9,
-    "filtro_cor": "eq=contrast=1.14:brightness=-0.02:saturation=1.12",
+    "duracao_corte_longo_seg": 4.0,
+    "qtd_clipes_longo": 22,
+    "duracao_corte_short_seg": 3.0,
+    "qtd_clipes_short": 10,
+    "filtro_cor": "eq=contrast=1.18:brightness=-0.04:saturation=1.15",
     "aplicar_vinheta": true,
     "fator_velocidade": 1.03,
     "marca_dagua": "assets/logo.png",
     "pasta_musicas": "assets/musicas",
-    "volume_musica_com_voz": 0.14,
-    "volume_musica_sem_voz": 0.45
+    "volume_musica_com_voz": 0.11,
+    "volume_musica_sem_voz": 0.42
   },
   "narracao": {
     "ativar_edge_tts": true,
@@ -102,23 +127,27 @@
     "selo": "SUBSOLO TECH"
   },
   "roteiro": {
-    "diretrizes": "Fale de tecnologia real, privacidade digital, segurança no celular e IA de forma prática e verificável. Sempre cite recursos, protocolos ou configurações reais (ex: Wi-Fi público, rastreamento por Bluetooth/UWB, permissões em segundo plano no Android/iOS, chips de 2nm, deepfakes de voz). NUNCA invente 'chips invisíveis que leem mentes' ou ficção científica disfarçada de notícia.",
+    "diretrizes": "Fale de tecnologia real, prática e verificável com ritmo ágil e linguagem clara. Alterne entre 5 pilares de alto engajamento no Brasil sem repetir seguido: (1) ajustes práticos de celular (Android, iPhone, WhatsApp, bateria, privacidade de localização e Bluetooth), (2) golpes digitais reais e defesa prática (clonagem de voz com IA, Wi-Fi público, carregador USB público, phishing no WhatsApp), (3) infraestrutura incrível da internet (cabos submarinos nos oceanos, data centers gigantes, satélites Starlink, funcionamento do GPS), (4) guerra dos chips e hardware (litografia EUV da ASML, chips de 2 nanômetros, GPUs de IA), (5) avanços reais de Inteligência Artificial e robótica que já afetam empregos e rotina. SEMPRE use acentuação perfeita em português. NUNCA invente ficção científica disfarçada de notícia. Encerre com um CTA prático (ex: 'Salve para conferir isso no seu celular hoje' ou 'Você já desligou essa opção? Comente').",
     "exemplos_titulo": [
-      "3 Permissões no Android Que Drenam Sua Bateria em Segundo Plano",
-      "Como Golpistas Clonam Sua Voz com Apenas 5 Segundos de Áudio",
-      "Por Que Você Nunca Deveria Usar Carregadores USB Públicos"
+      "3 Configurações do WhatsApp Que Você Precisa Ativar Hoje",
+      "Como Cabos no Fundo do Oceano Carregam 99% da Internet Mundial",
+      "Por Que a Máquina de Chips Mais Cara do Mundo Custa 380 Milhões",
+      "2 Ajustes no Android Que Fazem a Bateria Durar Muito Mais",
+      "O Que Acontece Quando Você Conecta o Celular em Um USB Público"
     ],
     "palavras_evitar_titulo": [
       "oculto",
       "oculta",
       "secreto",
       "secreta",
+      "segredo",
       "invisivel",
+      "invisível",
       "misterioso"
     ]
   },
   "metadados": {
-    "descricao_rodape": "Inscreva-se no Subsolo Tech para acompanhar os bastidores da tecnologia, segurança digital, hardware e inteligência artificial.",
+    "descricao_rodape": "Inscreva-se no Subsolo Tech para acompanhar os bastidores da tecnologia, segurança digital, dicas práticas de celular, hardware e inteligência artificial.",
     "hashtags_shorts": [
       "#Shorts",
       "#tecnologia",
@@ -128,10 +157,11 @@
     "tags_base": [
       "subsolo tech",
       "tecnologia",
+      "seguranca digital",
+      "dicas de celular",
       "inteligencia artificial",
-      "privacidade digital",
-      "celular",
-      "seguranca"
+      "privacidade",
+      "hardware"
     ]
   }
 }

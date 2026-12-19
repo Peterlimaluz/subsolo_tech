@@ -36,8 +36,10 @@ def _buscar_pexels(
     orientacao: str,
     duracao_min: int,
     largura_min: int,
+    tags_obrigatorias: list[str],
     tags_bloqueadas_extras: set[str],
     tags_permitidas: set[str],
+    ignorar_obrigatorias: bool = False,
 ) -> list[dict]:
     api_key = os.getenv("PEXELS_API_KEY", "").strip()
     if not api_key:
@@ -72,6 +74,8 @@ def _buscar_pexels(
         if not vid_id or duracao < duracao_min or clipe_ja_usado("pexels", vid_id):
             continue
         if _tem_tag_bloqueada(url_slug, tags_bloqueadas_extras, tags_permitidas):
+            continue
+        if not ignorar_obrigatorias and not _bate_tag_obrigatoria(url_slug, tags_obrigatorias):
             continue
 
         arquivos = [
@@ -230,7 +234,7 @@ def capturar_clipes(cfg: dict, formato: str = "shorts", qtd_desejada: int = 8) -
             break
         for fonte in fontes_cfg:
             if fonte == "pexels":
-                _adicionar(_buscar_pexels(query, orientacao, duracao_min, largura_min, tags_bloqueadas_extras, tags_permitidas))
+                _adicionar(_buscar_pexels(query, orientacao, duracao_min, largura_min, tags_obrigatorias, tags_bloqueadas_extras, tags_permitidas))
             elif fonte == "pixabay":
                 _adicionar(_buscar_pixabay(
                     query, orientacao, duracao_min, largura_min,
