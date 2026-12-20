@@ -451,6 +451,29 @@
         "pixabay_26732"
       ],
       "atualizado_em": "2026-12-19T15:06:43.111985"
+    },
+    "shorts_20261219_220605": {
+      "formato": "shorts",
+      "titulo": "Como Cabos Submarinos de Fibra Óptica Cruzam os Oceanos",
+      "status": "postado",
+      "youtube_id": "dtuZEaWKyhQ",
+      "url_youtube": "https://youtu.be/dtuZEaWKyhQ",
+      "clipes_ids": [
+        "pixabay_136256",
+        "pixabay_197485",
+        "pixabay_32756",
+        "pixabay_9277",
+        "pixabay_914",
+        "pixabay_23803",
+        "pixabay_142528",
+        "pixabay_289008",
+        "pixabay_275",
+        "pixabay_4848",
+        "pixabay_201748",
+        "pixabay_11722",
+        "pixabay_3134"
+      ],
+      "atualizado_em": "2026-12-19T22:07:13.066630"
     }
   },
   "clipes_usados": {
@@ -2357,6 +2380,97 @@
       "query": "coding keyboard dark",
       "pagina_origem": "https://pixabay.com/videos/id-26732/",
       "usado_em": "2026-12-19T15:06:43.110172"
+    },
+    "pixabay_136256": {
+      "fonte": "pixabay",
+      "id": "136256",
+      "query": "coding screen monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-136256/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_197485": {
+      "fonte": "pixabay",
+      "id": "197485",
+      "query": "robot technology dark lab",
+      "pagina_origem": "https://pixabay.com/videos/id-197485/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_32756": {
+      "fonte": "pixabay",
+      "id": "32756",
+      "query": "fiber optic lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-32756/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_9277": {
+      "fonte": "pixabay",
+      "id": "9277",
+      "query": "hacker laptop typing dark",
+      "pagina_origem": "https://pixabay.com/videos/id-9277/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_914": {
+      "fonte": "pixabay",
+      "id": "914",
+      "query": "microchip circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-914/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_23803": {
+      "fonte": "pixabay",
+      "id": "23803",
+      "query": "smartphone screen night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-23803/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_142528": {
+      "fonte": "pixabay",
+      "id": "142528",
+      "query": "coding screen monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-142528/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_289008": {
+      "fonte": "pixabay",
+      "id": "289008",
+      "query": "hacker laptop typing dark",
+      "pagina_origem": "https://pixabay.com/videos/id-289008/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_275": {
+      "fonte": "pixabay",
+      "id": "275",
+      "query": "fiber optic lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-275/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_4848": {
+      "fonte": "pixabay",
+      "id": "4848",
+      "query": "microchip circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-4848/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_201748": {
+      "fonte": "pixabay",
+      "id": "201748",
+      "query": "hacker laptop typing dark",
+      "pagina_origem": "https://pixabay.com/videos/id-201748/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_11722": {
+      "fonte": "pixabay",
+      "id": "11722",
+      "query": "server room lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-11722/",
+      "usado_em": "2026-12-19T22:07:13.064293"
+    },
+    "pixabay_3134": {
+      "fonte": "pixabay",
+      "id": "3134",
+      "query": "server room lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-3134/",
+      "usado_em": "2026-12-19T22:07:13.064293"
     }
   },
   "roteiros_usados": [
