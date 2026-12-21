@@ -537,6 +537,27 @@
         "pixabay_90453"
       ],
       "atualizado_em": "2026-12-20T15:07:25.033744"
+    },
+    "shorts_20261220_220607": {
+      "formato": "shorts",
+      "titulo": "Como Cabos Submarinos Mantêm a Internet de 99% do Mundo Ligada",
+      "status": "postado",
+      "youtube_id": "MK_unEbV5KY",
+      "url_youtube": "https://youtu.be/MK_unEbV5KY",
+      "clipes_ids": [
+        "pixabay_364463",
+        "pixabay_26793",
+        "pixabay_88738",
+        "pixabay_28236",
+        "pixabay_290579",
+        "pixabay_51766",
+        "pixabay_6455",
+        "pixabay_88492",
+        "pixabay_21985",
+        "pixabay_49815",
+        "pixabay_729"
+      ],
+      "atualizado_em": "2026-12-20T22:06:54.336829"
     }
   },
   "clipes_usados": {
@@ -2835,6 +2856,83 @@
       "query": "fiber optic lights dark",
       "pagina_origem": "https://pixabay.com/videos/id-90453/",
       "usado_em": "2026-12-20T15:07:25.030635"
+    },
+    "pixabay_364463": {
+      "fonte": "pixabay",
+      "id": "364463",
+      "query": "fiber optic lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-364463/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_26793": {
+      "fonte": "pixabay",
+      "id": "26793",
+      "query": "fiber optic lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-26793/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_88738": {
+      "fonte": "pixabay",
+      "id": "88738",
+      "query": "coding screen monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-88738/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_28236": {
+      "fonte": "pixabay",
+      "id": "28236",
+      "query": "robot technology dark lab",
+      "pagina_origem": "https://pixabay.com/videos/id-28236/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_290579": {
+      "fonte": "pixabay",
+      "id": "290579",
+      "query": "microchip circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-290579/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_51766": {
+      "fonte": "pixabay",
+      "id": "51766",
+      "query": "fiber optic lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-51766/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_6455": {
+      "fonte": "pixabay",
+      "id": "6455",
+      "query": "server room lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-6455/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_88492": {
+      "fonte": "pixabay",
+      "id": "88492",
+      "query": "fiber optic lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-88492/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_21985": {
+      "fonte": "pixabay",
+      "id": "21985",
+      "query": "fiber optic lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-21985/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_49815": {
+      "fonte": "pixabay",
+      "id": "49815",
+      "query": "coding screen monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-49815/",
+      "usado_em": "2026-12-20T22:06:54.334707"
+    },
+    "pixabay_729": {
+      "fonte": "pixabay",
+      "id": "729",
+      "query": "server room lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-729/",
+      "usado_em": "2026-12-20T22:06:54.334707"
     }
   },
   "roteiros_usados": [
