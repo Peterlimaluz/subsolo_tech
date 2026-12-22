@@ -1,0 +1,20 @@
+{
+  "canal_chave": "subsolo_tech",
+  "selo": "SUBSOLO TECH",
+  "cor_destaque": "#00E5FF",
+  "cor_badge": "#0D1B2A",
+  "usar_serif_capa": false,
+  "voz": "pt-BR-AntonioNeural",
+  "rate_base": "-8%",
+  "pitch_base": "-3Hz",
+  "estilo_narrativo": "Documentário investigativo de tecnologia e IA (estilo ColdFusion / Canaltech / Fábio Akita): histórias reais de chips, big techs, vazamentos, inteligência artificial, engenharia extrema e bastidores da indústria tech contados com clareza, tensão e impacto.",
+  "termos_bloqueados_visuais": [
+    "skateboard",
+    "neon tunnel",
+    "purple tunnel",
+    "horses",
+    "bubbles",
+    "ancient temple",
+    "soccer field"
+  ]
+}
