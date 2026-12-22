@@ -615,6 +615,18 @@
         "pixabay_61706"
       ],
       "atualizado_em": "2026-12-21T22:06:18.036194"
+    },
+    "longo_20261222_100722": {
+      "formato": "longo",
+      "titulo": "Por Que Seus Dados Continuam Sendo Coletados Mesmo Com o GPS Desligado",
+      "status": "postado",
+      "youtube_id": "MM1qwrm8FIw",
+      "url_youtube": "https://youtu.be/MM1qwrm8FIw",
+      "clipes_ids": [
+        "pixabay_171",
+        "pixabay_34591"
+      ],
+      "atualizado_em": "2026-12-22T10:07:36.522432"
     }
   },
   "clipes_usados": {
@@ -3179,6 +3191,20 @@
       "query": "coding screen monitor dark",
       "pagina_origem": "https://pixabay.com/videos/id-61706/",
       "usado_em": "2026-12-21T22:06:18.033806"
+    },
+    "pixabay_171": {
+      "fonte": "pixabay",
+      "id": "171",
+      "query": "server room data center rack lights",
+      "pagina_origem": "https://pixabay.com/videos/id-171/",
+      "usado_em": "2026-12-22T10:07:36.519041"
+    },
+    "pixabay_34591": {
+      "fonte": "pixabay",
+      "id": "34591",
+      "query": "cybersecurity hacker typing laptop dark",
+      "pagina_origem": "https://pixabay.com/videos/id-34591/",
+      "usado_em": "2026-12-22T10:07:36.519041"
     }
   },
   "roteiros_usados": [
