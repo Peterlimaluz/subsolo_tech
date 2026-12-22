@@ -603,6 +603,18 @@
         "pixabay_1048"
       ],
       "atualizado_em": "2026-12-21T15:06:32.267750"
+    },
+    "shorts_20261221_220607": {
+      "formato": "shorts",
+      "titulo": "Como Data Centers Gigantes Consomem Mais Energia Que Cidades",
+      "status": "postado",
+      "youtube_id": "XH-y-lZg7co",
+      "url_youtube": "https://youtu.be/XH-y-lZg7co",
+      "clipes_ids": [
+        "pixabay_992",
+        "pixabay_61706"
+      ],
+      "atualizado_em": "2026-12-21T22:06:18.036194"
     }
   },
   "clipes_usados": {
@@ -3153,6 +3165,20 @@
       "query": "computer motherboard hardware macro",
       "pagina_origem": "https://pixabay.com/videos/id-1048/",
       "usado_em": "2026-12-21T15:06:32.264926"
+    },
+    "pixabay_992": {
+      "fonte": "pixabay",
+      "id": "992",
+      "query": "coding screen monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-992/",
+      "usado_em": "2026-12-21T22:06:18.033806"
+    },
+    "pixabay_61706": {
+      "fonte": "pixabay",
+      "id": "61706",
+      "query": "coding screen monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-61706/",
+      "usado_em": "2026-12-21T22:06:18.033806"
     }
   },
   "roteiros_usados": [
