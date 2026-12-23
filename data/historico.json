@@ -638,6 +638,19 @@
         "pixabay_144014"
       ],
       "atualizado_em": "2026-12-22T15:06:46.185052"
+    },
+    "longo_20261223_100644": {
+      "formato": "longo",
+      "titulo": "Por Que Seus Dados de Localização Continuam Ativos",
+      "status": "postado",
+      "youtube_id": "6MDedPkGORI",
+      "url_youtube": "https://youtu.be/6MDedPkGORI",
+      "clipes_ids": [
+        "pixabay_133703",
+        "pixabay_21188",
+        "pixabay_199596"
+      ],
+      "atualizado_em": "2026-12-23T10:08:10.433877"
     }
   },
   "clipes_usados": {
@@ -3223,6 +3236,27 @@
       "query": "coding screen monitor dark",
       "pagina_origem": "https://pixabay.com/videos/id-144014/",
       "usado_em": "2026-12-22T15:06:46.182741"
+    },
+    "pixabay_133703": {
+      "fonte": "pixabay",
+      "id": "133703",
+      "query": "smartphone screen dark night hands",
+      "pagina_origem": "https://pixabay.com/videos/id-133703/",
+      "usado_em": "2026-12-23T10:08:10.430889"
+    },
+    "pixabay_21188": {
+      "fonte": "pixabay",
+      "id": "21188",
+      "query": "fiber optic cables glowing dark",
+      "pagina_origem": "https://pixabay.com/videos/id-21188/",
+      "usado_em": "2026-12-23T10:08:10.430889"
+    },
+    "pixabay_199596": {
+      "fonte": "pixabay",
+      "id": "199596",
+      "query": "microchip circuit board macro dark",
+      "pagina_origem": "https://pixabay.com/videos/id-199596/",
+      "usado_em": "2026-12-23T10:08:10.430889"
     }
   },
   "roteiros_usados": [
