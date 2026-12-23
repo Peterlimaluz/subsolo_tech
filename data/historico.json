@@ -651,6 +651,17 @@
         "pixabay_199596"
       ],
       "atualizado_em": "2026-12-23T10:08:10.433877"
+    },
+    "shorts_20261223_151801": {
+      "formato": "shorts",
+      "titulo": "Como Torres de Celular Rastreiam Sua Rota em Tempo Real",
+      "status": "postado",
+      "youtube_id": "6m4x5hNrjYs",
+      "url_youtube": "https://youtu.be/6m4x5hNrjYs",
+      "clipes_ids": [
+        "pixabay_3611"
+      ],
+      "atualizado_em": "2026-12-23T15:18:40.854650"
     }
   },
   "clipes_usados": {
@@ -3257,6 +3268,13 @@
       "query": "microchip circuit board macro dark",
       "pagina_origem": "https://pixabay.com/videos/id-199596/",
       "usado_em": "2026-12-23T10:08:10.430889"
+    },
+    "pixabay_3611": {
+      "fonte": "pixabay",
+      "id": "3611",
+      "query": "robot technology dark lab",
+      "pagina_origem": "https://pixabay.com/videos/id-3611/",
+      "usado_em": "2026-12-23T15:18:40.850963"
     }
   },
   "roteiros_usados": [
