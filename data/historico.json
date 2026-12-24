@@ -662,6 +662,17 @@
         "pixabay_3611"
       ],
       "atualizado_em": "2026-12-23T15:18:40.854650"
+    },
+    "shorts_20261223_220602": {
+      "formato": "shorts",
+      "titulo": "Carregadores USB Públicos Roubam Dados do Celular",
+      "status": "postado",
+      "youtube_id": "lxEUoltMs1k",
+      "url_youtube": "https://youtu.be/lxEUoltMs1k",
+      "clipes_ids": [
+        "pixabay_8246"
+      ],
+      "atualizado_em": "2026-12-23T22:06:25.440531"
     }
   },
   "clipes_usados": {
@@ -3275,6 +3286,13 @@
       "query": "robot technology dark lab",
       "pagina_origem": "https://pixabay.com/videos/id-3611/",
       "usado_em": "2026-12-23T15:18:40.850963"
+    },
+    "pixabay_8246": {
+      "fonte": "pixabay",
+      "id": "8246",
+      "query": "hacker laptop typing dark",
+      "pagina_origem": "https://pixabay.com/videos/id-8246/",
+      "usado_em": "2026-12-23T22:06:25.437264"
     }
   },
   "roteiros_usados": [
