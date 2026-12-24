@@ -673,6 +673,34 @@
         "pixabay_8246"
       ],
       "atualizado_em": "2026-12-23T22:06:25.440531"
+    },
+    "longo_20261224_100652": {
+      "formato": "longo",
+      "titulo": "Como Torres de Celular Mapeiam Cada Movimento Seu",
+      "status": "postado",
+      "youtube_id": "Kg5ZF97xFTU",
+      "url_youtube": "https://youtu.be/Kg5ZF97xFTU",
+      "clipes_ids": [
+        "pixabay_29507",
+        "pixabay_177347",
+        "pixabay_197283",
+        "pixabay_88240",
+        "pixabay_199788",
+        "pixabay_34126",
+        "pixabay_39292",
+        "pixabay_17399",
+        "pixabay_215246",
+        "pixabay_270164",
+        "pixabay_262186",
+        "pixabay_135019",
+        "pixabay_198887",
+        "pixabay_13446",
+        "pixabay_212001",
+        "pixabay_32225",
+        "pixabay_4941",
+        "pixabay_173197"
+      ],
+      "atualizado_em": "2026-12-24T10:10:40.506643"
     }
   },
   "clipes_usados": {
@@ -3293,6 +3321,132 @@
       "query": "hacker laptop typing dark",
       "pagina_origem": "https://pixabay.com/videos/id-8246/",
       "usado_em": "2026-12-23T22:06:25.437264"
+    },
+    "pixabay_29507": {
+      "fonte": "pixabay",
+      "id": "29507",
+      "query": "network cables switch server rack",
+      "pagina_origem": "https://pixabay.com/videos/id-29507/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_177347": {
+      "fonte": "pixabay",
+      "id": "177347",
+      "query": "server room data center rack lights",
+      "pagina_origem": "https://pixabay.com/videos/id-177347/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_197283": {
+      "fonte": "pixabay",
+      "id": "197283",
+      "query": "robotic arm industrial factory dark",
+      "pagina_origem": "https://pixabay.com/videos/id-197283/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_88240": {
+      "fonte": "pixabay",
+      "id": "88240",
+      "query": "robotic arm industrial factory dark",
+      "pagina_origem": "https://pixabay.com/videos/id-88240/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_199788": {
+      "fonte": "pixabay",
+      "id": "199788",
+      "query": "robotic arm industrial factory dark",
+      "pagina_origem": "https://pixabay.com/videos/id-199788/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_34126": {
+      "fonte": "pixabay",
+      "id": "34126",
+      "query": "robotic arm industrial factory dark",
+      "pagina_origem": "https://pixabay.com/videos/id-34126/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_39292": {
+      "fonte": "pixabay",
+      "id": "39292",
+      "query": "server room data center rack lights",
+      "pagina_origem": "https://pixabay.com/videos/id-39292/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_17399": {
+      "fonte": "pixabay",
+      "id": "17399",
+      "query": "server room data center rack lights",
+      "pagina_origem": "https://pixabay.com/videos/id-17399/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_215246": {
+      "fonte": "pixabay",
+      "id": "215246",
+      "query": "network cables switch server rack",
+      "pagina_origem": "https://pixabay.com/videos/id-215246/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_270164": {
+      "fonte": "pixabay",
+      "id": "270164",
+      "query": "network cables switch server rack",
+      "pagina_origem": "https://pixabay.com/videos/id-270164/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_262186": {
+      "fonte": "pixabay",
+      "id": "262186",
+      "query": "robotic arm industrial factory dark",
+      "pagina_origem": "https://pixabay.com/videos/id-262186/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_135019": {
+      "fonte": "pixabay",
+      "id": "135019",
+      "query": "network cables switch server rack",
+      "pagina_origem": "https://pixabay.com/videos/id-135019/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_198887": {
+      "fonte": "pixabay",
+      "id": "198887",
+      "query": "server room data center rack lights",
+      "pagina_origem": "https://pixabay.com/videos/id-198887/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_13446": {
+      "fonte": "pixabay",
+      "id": "13446",
+      "query": "network cables switch server rack",
+      "pagina_origem": "https://pixabay.com/videos/id-13446/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_212001": {
+      "fonte": "pixabay",
+      "id": "212001",
+      "query": "robotic arm industrial factory dark",
+      "pagina_origem": "https://pixabay.com/videos/id-212001/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_32225": {
+      "fonte": "pixabay",
+      "id": "32225",
+      "query": "network cables switch server rack",
+      "pagina_origem": "https://pixabay.com/videos/id-32225/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_4941": {
+      "fonte": "pixabay",
+      "id": "4941",
+      "query": "network cables switch server rack",
+      "pagina_origem": "https://pixabay.com/videos/id-4941/",
+      "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_173197": {
+      "fonte": "pixabay",
+      "id": "173197",
+      "query": "network cables switch server rack",
+      "pagina_origem": "https://pixabay.com/videos/id-173197/",
+      "usado_em": "2026-12-24T10:10:40.502782"
     }
   },
   "roteiros_usados": [
