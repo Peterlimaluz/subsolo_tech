@@ -701,6 +701,17 @@
         "pixabay_173197"
       ],
       "atualizado_em": "2026-12-24T10:10:40.506643"
+    },
+    "shorts_20261224_220558": {
+      "formato": "shorts",
+      "titulo": "O Perigo Real de Usar Carregadores USB em Aeroportos",
+      "status": "postado",
+      "youtube_id": "rN1C7kYTyy8",
+      "url_youtube": "https://youtu.be/rN1C7kYTyy8",
+      "clipes_ids": [
+        "pixabay_19044"
+      ],
+      "atualizado_em": "2026-12-24T22:06:12.662426"
     }
   },
   "clipes_usados": {
@@ -3447,6 +3458,13 @@
       "query": "network cables switch server rack",
       "pagina_origem": "https://pixabay.com/videos/id-173197/",
       "usado_em": "2026-12-24T10:10:40.502782"
+    },
+    "pixabay_19044": {
+      "fonte": "pixabay",
+      "id": "19044",
+      "query": "robot technology dark lab",
+      "pagina_origem": "https://pixabay.com/videos/id-19044/",
+      "usado_em": "2026-12-24T22:06:12.659428"
     }
   },
   "roteiros_usados": [
