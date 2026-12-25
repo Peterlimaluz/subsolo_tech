@@ -712,6 +712,19 @@
         "pixabay_19044"
       ],
       "atualizado_em": "2026-12-24T22:06:12.662426"
+    },
+    "longo_20261225_150724": {
+      "formato": "longo",
+      "titulo": "O Caminho Oculto Que Sua Localização Faz No Celular",
+      "status": "postado",
+      "youtube_id": "Ihqj8owDX84",
+      "url_youtube": "https://youtu.be/Ihqj8owDX84",
+      "clipes_ids": [
+        "pixabay_248880",
+        "pixabay_3138",
+        "pixabay_2144"
+      ],
+      "atualizado_em": "2026-12-25T15:09:40.199504"
     }
   },
   "clipes_usados": {
@@ -3465,6 +3478,27 @@
       "query": "robot technology dark lab",
       "pagina_origem": "https://pixabay.com/videos/id-19044/",
       "usado_em": "2026-12-24T22:06:12.659428"
+    },
+    "pixabay_248880": {
+      "fonte": "pixabay",
+      "id": "248880",
+      "query": "fiber optic cables glowing dark",
+      "pagina_origem": "https://pixabay.com/videos/id-248880/",
+      "usado_em": "2026-12-25T15:09:40.196345"
+    },
+    "pixabay_3138": {
+      "fonte": "pixabay",
+      "id": "3138",
+      "query": "fiber optic cables glowing dark",
+      "pagina_origem": "https://pixabay.com/videos/id-3138/",
+      "usado_em": "2026-12-25T15:09:40.196345"
+    },
+    "pixabay_2144": {
+      "fonte": "pixabay",
+      "id": "2144",
+      "query": "fiber optic cables glowing dark",
+      "pagina_origem": "https://pixabay.com/videos/id-2144/",
+      "usado_em": "2026-12-25T15:09:40.196345"
     }
   },
   "roteiros_usados": [
