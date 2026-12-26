@@ -737,6 +737,18 @@
         "pixabay_166808"
       ],
       "atualizado_em": "2026-12-26T10:08:11.355548"
+    },
+    "shorts_20261226_150619": {
+      "formato": "shorts",
+      "titulo": "Como Cabos Submarinos Mantêm a Internet Mundial Conectada",
+      "status": "postado",
+      "youtube_id": "_Em9l8OYZC4",
+      "url_youtube": "https://youtu.be/_Em9l8OYZC4",
+      "clipes_ids": [
+        "pixabay_111279",
+        "pixabay_2145"
+      ],
+      "atualizado_em": "2026-12-26T15:06:41.391751"
     }
   },
   "clipes_usados": {
@@ -3525,6 +3537,20 @@
       "query": "robotic arm industrial factory dark",
       "pagina_origem": "https://pixabay.com/videos/id-166808/",
       "usado_em": "2026-12-26T10:08:11.351978"
+    },
+    "pixabay_111279": {
+      "fonte": "pixabay",
+      "id": "111279",
+      "query": "fiber optic lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-111279/",
+      "usado_em": "2026-12-26T15:06:41.388967"
+    },
+    "pixabay_2145": {
+      "fonte": "pixabay",
+      "id": "2145",
+      "query": "server room lights dark",
+      "pagina_origem": "https://pixabay.com/videos/id-2145/",
+      "usado_em": "2026-12-26T15:06:41.388967"
     }
   },
   "roteiros_usados": [
