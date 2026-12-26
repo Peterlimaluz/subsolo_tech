@@ -725,6 +725,18 @@
         "pixabay_2144"
       ],
       "atualizado_em": "2026-12-25T15:09:40.199504"
+    },
+    "longo_20261226_100627": {
+      "formato": "longo",
+      "titulo": "Três Ajustes de Bluetooth e Localização no Celular",
+      "status": "postado",
+      "youtube_id": "TOG7OvjhJmc",
+      "url_youtube": "https://youtu.be/TOG7OvjhJmc",
+      "clipes_ids": [
+        "pixabay_81241",
+        "pixabay_166808"
+      ],
+      "atualizado_em": "2026-12-26T10:08:11.355548"
     }
   },
   "clipes_usados": {
@@ -3499,6 +3511,20 @@
       "query": "fiber optic cables glowing dark",
       "pagina_origem": "https://pixabay.com/videos/id-2144/",
       "usado_em": "2026-12-25T15:09:40.196345"
+    },
+    "pixabay_81241": {
+      "fonte": "pixabay",
+      "id": "81241",
+      "query": "robotic arm industrial factory dark",
+      "pagina_origem": "https://pixabay.com/videos/id-81241/",
+      "usado_em": "2026-12-26T10:08:11.351978"
+    },
+    "pixabay_166808": {
+      "fonte": "pixabay",
+      "id": "166808",
+      "query": "robotic arm industrial factory dark",
+      "pagina_origem": "https://pixabay.com/videos/id-166808/",
+      "usado_em": "2026-12-26T10:08:11.351978"
     }
   },
   "roteiros_usados": [
