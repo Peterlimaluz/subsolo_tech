@@ -749,6 +749,17 @@
         "pixabay_2145"
       ],
       "atualizado_em": "2026-12-26T15:06:41.391751"
+    },
+    "shorts_20261226_220618": {
+      "formato": "shorts",
+      "titulo": "Como Torres de Celular Registram Seu Histórico de Deslocamento",
+      "status": "postado",
+      "youtube_id": "ZdLmt_35l4I",
+      "url_youtube": "https://youtu.be/ZdLmt_35l4I",
+      "clipes_ids": [
+        "pixabay_32386"
+      ],
+      "atualizado_em": "2026-12-26T22:06:41.670076"
     }
   },
   "clipes_usados": {
@@ -3551,6 +3562,13 @@
       "query": "server room lights dark",
       "pagina_origem": "https://pixabay.com/videos/id-2145/",
       "usado_em": "2026-12-26T15:06:41.388967"
+    },
+    "pixabay_32386": {
+      "fonte": "pixabay",
+      "id": "32386",
+      "query": "microchip circuit board macro",
+      "pagina_origem": "https://pixabay.com/videos/id-32386/",
+      "usado_em": "2026-12-26T22:06:41.666970"
     }
   },
   "roteiros_usados": [
