@@ -1,7 +1,21 @@
+"""
+Subsolo Tech v5 — Gerador de Thumbnail High-CTR (1280x720).
+
+Visual Cyber-Editorial inspirado nos canais tech de maior CTR no Brasil:
+- Frame limpo do B-roll em 16:9 com grade HUD sutil e contraste cinematográfico
+- Gradiente lateral escuro para leitura instantânea no celular
+- Selo superior em pílula ciano/amarelo + barra vertical neon
+- Tipografia gigante (2-4 palavras) alternando Branco Puro + Amarelo Alerta (#FFD400) / Ciano (#00E5FF) com contorno preto grosso
+"""
+
+from __future__ import annotations
+
 import os
 import subprocess
 import textwrap
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+from typing import Any
+
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
 FONT_CANDIDATOS = [
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
@@ -19,7 +33,7 @@ def _carregar_fonte(tamanho: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFon
 
 def _hex_para_rgb(
     cor_hex: str,
-    padrao: tuple[int, int, int] = (255, 200, 40),
+    padrao: tuple[int, int, int] = (0, 229, 255),
 ) -> tuple[int, int, int]:
     cor = (cor_hex or "").strip().lstrip("#")
     if len(cor) == 6:
@@ -32,106 +46,153 @@ def _hex_para_rgb(
 
 def _extrair_frame_limpo(caminho_video: str, destino_jpg: str) -> bool:
     cmd = [
-        "ffmpeg", "-y", "-ss", "1.5", "-i", caminho_video,
-        "-frames:v", "1", "-q:v", "2", destino_jpg,
+        "ffmpeg",
+        "-y",
+        "-ss",
+        "1.2",
+        "-i",
+        caminho_video,
+        "-frames:v",
+        "1",
+        "-q:v",
+        "2",
+        destino_jpg,
     ]
     res = subprocess.run(cmd, capture_output=True)
     return res.returncode == 0 and os.path.exists(destino_jpg)
+
+
+def _recortar_16_9(img: Image.Image, largura: int = 1280, altura: int = 720) -> Image.Image:
+    w, h = img.size
+    alvo_ratio = largura / altura
+    atual_ratio = w / max(1, h)
+    if atual_ratio > alvo_ratio:
+        novo_w = int(h * alvo_ratio)
+        x0 = (w - novo_w) // 2
+        img = img.crop((x0, 0, x0 + novo_w, h))
+    else:
+        novo_h = int(w / alvo_ratio)
+        y0 = (h - novo_h) // 2
+        img = img.crop((0, y0, w, y0 + novo_h))
+    return img.resize((largura, altura), Image.Resampling.LANCZOS)
 
 
 def gerar_thumbnail_longo(
     caminho_clipe_base: str,
     texto_thumb: str,
     caminho_saida: str,
-    cfg: dict,
+    cfg: dict[str, Any],
 ) -> str | None:
-    """
-    Gera thumbnail 1280x720 de alto contraste para vídeos longos:
-    - Frame limpo (sem legenda) do primeiro clipe em 16:9
-    - Escurecimento cinematográfico com gradiente lateral
-    - Texto curto (2-4 palavras) em caixa alta com contorno forte e barra de destaque
-    """
     tmp_frame = caminho_saida + ".frame.jpg"
     if not _extrair_frame_limpo(caminho_clipe_base, tmp_frame):
         return None
 
     try:
-        img = Image.open(tmp_frame).convert("RGB")
-        # Crop central exato para 16:9 (1280x720)
-        alvo_w, alvo_h = 1280, 720
-        ratio_src = img.width / img.height
-        ratio_dst = alvo_w / alvo_h
-        if ratio_src > ratio_dst:
-            novo_w = int(img.height * ratio_dst)
-            x0 = (img.width - novo_w) // 2
-            img = img.crop((x0, 0, x0 + novo_w, img.height))
-        else:
-            novo_h = int(img.width / ratio_dst)
-            y0 = (img.height - novo_h) // 2
-            img = img.crop((0, y0, img.width, y0 + novo_h))
+        W, H = 1280, 720
+        base = Image.open(tmp_frame).convert("RGB")
+        base = _recortar_16_9(base, W, H)
+        base = ImageEnhance.Contrast(base).enhance(1.25)
+        base = ImageEnhance.Color(base).enhance(1.15)
+        base = ImageEnhance.Brightness(base).enhance(0.88)
 
-        img = img.resize((alvo_w, alvo_h), Image.Resampling.LANCZOS)
-        img = ImageEnhance.Contrast(img).enhance(1.18)
-        img = ImageEnhance.Brightness(img).enhance(0.72)
-
-        # Gradiente escuro na metade esquerda/inferior para leitura instantânea no celular
-        overlay = Image.new("RGBA", (alvo_w, alvo_h), (0, 0, 0, 0))
-        draw_ov = ImageDraw.Draw(overlay)
-        for y in range(alvo_h):
-            alpha = int(165 * (y / alvo_h) ** 1.35) + 45
-            draw_ov.line([(0, y), (alvo_w, y)], fill=(0, 0, 0, min(alpha, 215)))
-
-        img = Image.alpha_composite(img.convert("RGBA"), overlay)
-        draw = ImageDraw.Draw(img)
+        img = base.convert("RGBA")
 
         thumb_cfg = cfg.get("thumbnail", {})
-        cor_destaque = _hex_para_rgb(thumb_cfg.get("cor_destaque", "#FFD23F"))
-        selo = thumb_cfg.get("selo", cfg["canal"]["nome"]).upper()
+        cor_ciano = _hex_para_rgb(str(thumb_cfg.get("cor_destaque", "#00E5FF")), (0, 229, 255))
+        cor_alerta = _hex_para_rgb(str(thumb_cfg.get("cor_alerta", "#FFD400")), (255, 212, 0))
+        selo = str(thumb_cfg.get("selo", "SUBSOLO TECH")).strip().upper() or "SUBSOLO TECH"
 
-        # Quebra o texto em no máximo 2 linhas grandes
-        frase = (texto_thumb or "").strip().upper()
-        linhas = textwrap.wrap(frase, width=14)[:2] or [cfg["canal"]["nome"].upper()]
+        # Gradiente escuro lateral esquerdo (garante leitura máxima no mobile)
+        overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        odraw = ImageDraw.Draw(overlay)
+        for x in range(W):
+            t = max(0.0, 1.0 - (x / (W * 0.88)))
+            alpha = int(235 * (t ** 1.25))
+            odraw.line([(x, 0), (x, H)], fill=(5, 11, 22, alpha))
 
-        fonte_grande = _carregar_fonte(118 if len(linhas) == 1 else 104)
-        fonte_selo = _carregar_fonte(34)
+        # Grade tech sutil no canto inferior direito
+        for gx in range(740, W, 64):
+            odraw.line([(gx, 0), (gx, H)], fill=(cor_ciano[0], cor_ciano[1], cor_ciano[2], 20), width=1)
+        for gy in range(0, H, 64):
+            odraw.line([(740, gy), (W, gy)], fill=(cor_ciano[0], cor_ciano[1], cor_ciano[2], 20), width=1)
 
-        # Barra superior discreta com o selo do canal
-        bbox_selo = draw.textbbox((0, 0), selo, font=fonte_selo)
-        sw = bbox_selo[2] - bbox_selo[0]
-        sh = bbox_selo[3] - bbox_selo[1]
-        pad_x, pad_y = 22, 12
+        # Moldura cyber superior/inferior discreta
+        odraw.rectangle([(0, 0), (W, 8)], fill=(cor_ciano[0], cor_ciano[1], cor_ciano[2], 220))
+        odraw.rectangle([(0, H - 8), (W, H)], fill=(cor_alerta[0], cor_alerta[1], cor_alerta[2], 220))
+
+        img = Image.alpha_composite(img, overlay)
+        draw = ImageDraw.Draw(img)
+
+        # Pílula de selo no topo esquerdo
+        fonte_selo = _carregar_fonte(30)
+        selo_bbox = draw.textbbox((0, 0), selo, font=fonte_selo)
+        selo_w = (selo_bbox[2] - selo_bbox[0]) + 44
+        selo_h = 52
         draw.rounded_rectangle(
-            [70, 62, 70 + sw + pad_x * 2, 62 + sh + pad_y * 2],
-            radius=10,
-            fill=(*cor_destaque, 240),
+            [(58, 56), (58 + selo_w, 56 + selo_h)],
+            radius=12,
+            fill=(cor_ciano[0], cor_ciano[1], cor_ciano[2], 245),
         )
-        draw.text((70 + pad_x, 62 + pad_y - 2), selo, font=fonte_selo, fill=(15, 15, 15, 255))
+        draw.text((80, 65), selo, font=fonte_selo, fill=(6, 12, 22, 255))
 
-        # Texto principal centralizado verticalmente na parte inferior
-        y_cursor = 340 if len(linhas) == 2 else 410
+        # Quebra inteligente da manchete em 2 a 3 linhas de alto impacto
+        manchete = " ".join((texto_thumb or "TECNOLOGIA REAL").upper().split())
+        linhas = textwrap.wrap(manchete, width=11)[:3]
+        if not linhas:
+            linhas = ["SUBSOLO", "TECH"]
+
+        # Ajusta fonte dinamicamente para caber em 780px de largura
+        tam_fonte = 122 if len(linhas) <= 2 else 104
+        fonte_titulo = _carregar_fonte(tam_fonte)
+        while tam_fonte > 64:
+            fonte_titulo = _carregar_fonte(tam_fonte)
+            larg_max = max(
+                draw.textbbox((0, 0), ln, font=fonte_titulo)[2]
+                - draw.textbbox((0, 0), ln, font=fonte_titulo)[0]
+                for ln in linhas
+            )
+            if larg_max <= 800:
+                break
+            tam_fonte -= 6
+
+        altura_linha = int(tam_fonte * 1.16)
+        bloco_h = altura_linha * len(linhas)
+        y_inicio = max(165, (H - bloco_h) // 2 + 25)
+
+        # Barra vertical neon ao lado do título
+        draw.rounded_rectangle(
+            [(58, y_inicio + 6), (72, y_inicio + bloco_h - 6)],
+            radius=6,
+            fill=(cor_alerta[0], cor_alerta[1], cor_alerta[2], 255),
+        )
+
+        # Desenha linhas com sombra + contorno preto grosso + cor alternada (Branco / Amarelo / Ciano)
+        cores_linhas = [
+            (255, 255, 255, 255),
+            (cor_alerta[0], cor_alerta[1], cor_alerta[2], 255),
+            (cor_ciano[0], cor_ciano[1], cor_ciano[2], 255),
+        ]
         for idx, linha in enumerate(linhas):
-            cor_txt = (255, 255, 255, 255) if idx == 0 else (*cor_destaque, 255)
-            # Sombra projetada + contorno espesso
-            draw.text((78, y_cursor + 8), linha, font=fonte_grande, fill=(0, 0, 0, 220))
+            y = y_inicio + idx * altura_linha
+            cor_txt = cores_linhas[idx % len(cores_linhas)]
             draw.text(
-                (70, y_cursor),
+                (100 + 6, y + 6),
                 linha,
-                font=fonte_grande,
+                font=fonte_titulo,
+                fill=(0, 0, 0, 210),
+            )
+            draw.text(
+                (100, y),
+                linha,
+                font=fonte_titulo,
                 fill=cor_txt,
                 stroke_width=8,
                 stroke_fill=(0, 0, 0, 255),
             )
-            y_cursor += 126
-
-        # Barra de acento na base esquerda
-        draw.rectangle([70, 648, 390, 660], fill=(*cor_destaque, 255))
 
         os.makedirs(os.path.dirname(caminho_saida) or ".", exist_ok=True)
-        img.convert("RGB").save(caminho_saida, "JPEG", quality=90, optimize=True)
+        img.convert("RGB").save(caminho_saida, "JPEG", quality=94)
         return caminho_saida
-    except Exception as e:
-        print(f"    [AVISO] Não foi possível gerar thumbnail automática: {e}")
-        return None
     finally:
         if os.path.exists(tmp_frame):
             try:
