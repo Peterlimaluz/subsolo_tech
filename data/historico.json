@@ -760,6 +760,48 @@
         "pixabay_32386"
       ],
       "atualizado_em": "2026-12-26T22:06:41.670076"
+    },
+    "longo_20261227_182742": {
+      "formato": "longo",
+      "titulo": "O Perigo Invisível no Seu Celular: Onde os Agentes de IA Chegaram",
+      "status": "postado",
+      "youtube_id": "jIcbVSfQASk",
+      "url_youtube": "https://youtu.be/jIcbVSfQASk",
+      "clipes_ids": [
+        "pixabay_85686",
+        "pixabay_10874",
+        "pixabay_81185",
+        "pixabay_278285",
+        "pixabay_27784",
+        "pixabay_200955",
+        "pixabay_370344",
+        "pixabay_303274",
+        "pixabay_291400",
+        "pixabay_146436",
+        "pixabay_100218",
+        "pixabay_3834",
+        "pixabay_150882",
+        "pixabay_5275",
+        "pixabay_37027",
+        "pixabay_11051",
+        "pixabay_218364",
+        "pixabay_30876",
+        "pixabay_3735",
+        "pixabay_24255",
+        "pixabay_33093",
+        "pixabay_209140",
+        "pixabay_16165",
+        "pixabay_25613",
+        "pixabay_1084",
+        "pixabay_21116",
+        "pixabay_15324",
+        "pixabay_23611",
+        "pixabay_120168",
+        "pixabay_216671",
+        "pixabay_144015",
+        "pixabay_44703"
+      ],
+      "atualizado_em": "2026-12-27T18:34:51.391091"
     }
   },
   "clipes_usados": {
@@ -3569,6 +3611,230 @@
       "query": "microchip circuit board macro",
       "pagina_origem": "https://pixabay.com/videos/id-32386/",
       "usado_em": "2026-12-26T22:06:41.666970"
+    },
+    "pixabay_85686": {
+      "fonte": "pixabay",
+      "id": "85686",
+      "query": "deep ocean underwater cables dark",
+      "pagina_origem": "https://pixabay.com/videos/id-85686/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_10874": {
+      "fonte": "pixabay",
+      "id": "10874",
+      "query": "cybersecurity code terminal monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-10874/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_81185": {
+      "fonte": "pixabay",
+      "id": "81185",
+      "query": "server room data center dark neon lights",
+      "pagina_origem": "https://pixabay.com/videos/id-81185/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_278285": {
+      "fonte": "pixabay",
+      "id": "278285",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-278285/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_27784": {
+      "fonte": "pixabay",
+      "id": "27784",
+      "query": "deep ocean underwater cables dark",
+      "pagina_origem": "https://pixabay.com/videos/id-27784/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_200955": {
+      "fonte": "pixabay",
+      "id": "200955",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-200955/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_370344": {
+      "fonte": "pixabay",
+      "id": "370344",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-370344/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_303274": {
+      "fonte": "pixabay",
+      "id": "303274",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-303274/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_291400": {
+      "fonte": "pixabay",
+      "id": "291400",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-291400/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_146436": {
+      "fonte": "pixabay",
+      "id": "146436",
+      "query": "microchip silicon wafer macro dark",
+      "pagina_origem": "https://pixabay.com/videos/id-146436/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_100218": {
+      "fonte": "pixabay",
+      "id": "100218",
+      "query": "futuristic artificial intelligence neural network dark",
+      "pagina_origem": "https://pixabay.com/videos/id-100218/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_3834": {
+      "fonte": "pixabay",
+      "id": "3834",
+      "query": "server room data center dark neon lights",
+      "pagina_origem": "https://pixabay.com/videos/id-3834/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_150882": {
+      "fonte": "pixabay",
+      "id": "150882",
+      "query": "microchip silicon wafer macro dark",
+      "pagina_origem": "https://pixabay.com/videos/id-150882/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_5275": {
+      "fonte": "pixabay",
+      "id": "5275",
+      "query": "server room data center dark neon lights",
+      "pagina_origem": "https://pixabay.com/videos/id-5275/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_37027": {
+      "fonte": "pixabay",
+      "id": "37027",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-37027/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_11051": {
+      "fonte": "pixabay",
+      "id": "11051",
+      "query": "robotics laboratory dark technology",
+      "pagina_origem": "https://pixabay.com/videos/id-11051/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_218364": {
+      "fonte": "pixabay",
+      "id": "218364",
+      "query": "fiber optic cables glowing blue dark",
+      "pagina_origem": "https://pixabay.com/videos/id-218364/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_30876": {
+      "fonte": "pixabay",
+      "id": "30876",
+      "query": "cybersecurity code terminal monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-30876/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_3735": {
+      "fonte": "pixabay",
+      "id": "3735",
+      "query": "server room data center dark neon lights",
+      "pagina_origem": "https://pixabay.com/videos/id-3735/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_24255": {
+      "fonte": "pixabay",
+      "id": "24255",
+      "query": "cybersecurity code terminal monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-24255/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_33093": {
+      "fonte": "pixabay",
+      "id": "33093",
+      "query": "computer motherboard gpu hardware closeup dark",
+      "pagina_origem": "https://pixabay.com/videos/id-33093/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_209140": {
+      "fonte": "pixabay",
+      "id": "209140",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-209140/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_16165": {
+      "fonte": "pixabay",
+      "id": "16165",
+      "query": "deep ocean underwater cables dark",
+      "pagina_origem": "https://pixabay.com/videos/id-16165/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_25613": {
+      "fonte": "pixabay",
+      "id": "25613",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-25613/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_1084": {
+      "fonte": "pixabay",
+      "id": "1084",
+      "query": "deep ocean underwater cables dark",
+      "pagina_origem": "https://pixabay.com/videos/id-1084/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_21116": {
+      "fonte": "pixabay",
+      "id": "21116",
+      "query": "server room data center dark neon lights",
+      "pagina_origem": "https://pixabay.com/videos/id-21116/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_15324": {
+      "fonte": "pixabay",
+      "id": "15324",
+      "query": "deep ocean underwater cables dark",
+      "pagina_origem": "https://pixabay.com/videos/id-15324/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_23611": {
+      "fonte": "pixabay",
+      "id": "23611",
+      "query": "cybersecurity code terminal monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-23611/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_120168": {
+      "fonte": "pixabay",
+      "id": "120168",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-120168/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_216671": {
+      "fonte": "pixabay",
+      "id": "216671",
+      "query": "microchip silicon wafer macro dark",
+      "pagina_origem": "https://pixabay.com/videos/id-216671/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_144015": {
+      "fonte": "pixabay",
+      "id": "144015",
+      "query": "robotics laboratory dark technology",
+      "pagina_origem": "https://pixabay.com/videos/id-144015/",
+      "usado_em": "2026-12-27T18:34:51.387210"
+    },
+    "pixabay_44703": {
+      "fonte": "pixabay",
+      "id": "44703",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-44703/",
+      "usado_em": "2026-12-27T18:34:51.387210"
     }
   },
   "roteiros_usados": [
