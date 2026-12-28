@@ -851,6 +851,28 @@
         "pixabay_908"
       ],
       "atualizado_em": "2026-12-28T01:12:47.127871"
+    },
+    "shorts_20261228_020026": {
+      "formato": "shorts",
+      "titulo": "A Máquina de 380 Milhões Que Dispara Lasers em Gotas de Estanho #Shorts",
+      "status": "postado",
+      "youtube_id": "p-Qw6pvB5r0",
+      "url_youtube": "https://youtu.be/p-Qw6pvB5r0",
+      "clipes_ids": [
+        "pixabay_128638",
+        "pixabay_202368",
+        "pixabay_26533",
+        "pixabay_128633",
+        "pixabay_36656",
+        "pixabay_65993",
+        "pixabay_28457",
+        "pixabay_17763",
+        "pixabay_112957",
+        "pixabay_47023",
+        "pixabay_208492",
+        "pixabay_200276"
+      ],
+      "atualizado_em": "2026-12-28T02:01:51.158797"
     }
   },
   "clipes_usados": {
@@ -4157,6 +4179,90 @@
       "query": "deep ocean underwater cables dark",
       "pagina_origem": "https://pixabay.com/videos/id-908/",
       "usado_em": "2026-12-28T01:12:47.123911"
+    },
+    "pixabay_128638": {
+      "fonte": "pixabay",
+      "id": "128638",
+      "query": "fiber optic light data stream dark",
+      "pagina_origem": "https://pixabay.com/videos/id-128638/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_202368": {
+      "fonte": "pixabay",
+      "id": "202368",
+      "query": "data center server racks blue lights",
+      "pagina_origem": "https://pixabay.com/videos/id-202368/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_26533": {
+      "fonte": "pixabay",
+      "id": "26533",
+      "query": "cybersecurity hacker code screen dark",
+      "pagina_origem": "https://pixabay.com/videos/id-26533/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_128633": {
+      "fonte": "pixabay",
+      "id": "128633",
+      "query": "fiber optic light data stream dark",
+      "pagina_origem": "https://pixabay.com/videos/id-128633/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_36656": {
+      "fonte": "pixabay",
+      "id": "36656",
+      "query": "data center server racks blue lights",
+      "pagina_origem": "https://pixabay.com/videos/id-36656/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_65993": {
+      "fonte": "pixabay",
+      "id": "65993",
+      "query": "industrial robot arm dark factory",
+      "pagina_origem": "https://pixabay.com/videos/id-65993/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_28457": {
+      "fonte": "pixabay",
+      "id": "28457",
+      "query": "fiber optic light data stream dark",
+      "pagina_origem": "https://pixabay.com/videos/id-28457/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_17763": {
+      "fonte": "pixabay",
+      "id": "17763",
+      "query": "fiber optic light data stream dark",
+      "pagina_origem": "https://pixabay.com/videos/id-17763/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_112957": {
+      "fonte": "pixabay",
+      "id": "112957",
+      "query": "artificial intelligence brain digital dark",
+      "pagina_origem": "https://pixabay.com/videos/id-112957/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_47023": {
+      "fonte": "pixabay",
+      "id": "47023",
+      "query": "smartphone futuristic hologram dark",
+      "pagina_origem": "https://pixabay.com/videos/id-47023/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_208492": {
+      "fonte": "pixabay",
+      "id": "208492",
+      "query": "artificial intelligence brain digital dark",
+      "pagina_origem": "https://pixabay.com/videos/id-208492/",
+      "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_200276": {
+      "fonte": "pixabay",
+      "id": "200276",
+      "query": "industrial robot arm dark factory",
+      "pagina_origem": "https://pixabay.com/videos/id-200276/",
+      "usado_em": "2026-12-28T02:01:51.155210"
     }
   },
   "roteiros_usados": [

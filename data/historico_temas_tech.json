@@ -1,16 +1,19 @@
 {
-  "atualizado_em": "2026-12-28T01:05:49.022028+00:00",
+  "atualizado_em": "2026-12-28T02:00:04.546573+00:00",
   "recentes_ids": [
+    "st_short_03_asml_maquina_380m",
     "st_longo_04_starlink_direto_celular_brasil",
     "st_longo_03_agentes_ia_perigo_celular",
     "st_longo_02_guerra_chips_2nm"
   ],
   "recentes_pilares": [
+    "hardware_chips",
     "mega_infra",
     "ia_celular",
     "hardware_chips"
   ],
   "recentes_titulos": [
+    "A Máquina de 380 Milhões Que Dispara Lasers em Gotas de Estanho #Shorts",
     "Starlink Direto no Celular: O Fim das Áreas Sem Sinal no Brasil?",
     "O Perigo Invisível no Seu Celular: Onde os Agentes de IA Chegaram",
     "A Guerra Silenciosa Pelos Chips de 2 Nanômetros Que Movem a IA"
