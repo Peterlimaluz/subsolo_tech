@@ -873,6 +873,21 @@
         "pixabay_200276"
       ],
       "atualizado_em": "2026-12-28T02:01:51.158797"
+    },
+    "shorts_20261228_132118": {
+      "formato": "shorts",
+      "titulo": "SpaceX Quer Colocar 1 Milhão de Satélites de IA no Espaço #Shorts",
+      "status": "postado",
+      "youtube_id": "gp7G7gBVnLg",
+      "url_youtube": "https://youtu.be/gp7G7gBVnLg",
+      "clipes_ids": [
+        "pixabay_223839",
+        "pixabay_185341",
+        "pixabay_564",
+        "pixabay_40054",
+        "pixabay_8686"
+      ],
+      "atualizado_em": "2026-12-28T13:22:26.293746"
     }
   },
   "clipes_usados": {
@@ -4263,6 +4278,41 @@
       "query": "industrial robot arm dark factory",
       "pagina_origem": "https://pixabay.com/videos/id-200276/",
       "usado_em": "2026-12-28T02:01:51.155210"
+    },
+    "pixabay_223839": {
+      "fonte": "pixabay",
+      "id": "223839",
+      "query": "data center server racks blue lights",
+      "pagina_origem": "https://pixabay.com/videos/id-223839/",
+      "usado_em": "2026-12-28T13:22:26.289495"
+    },
+    "pixabay_185341": {
+      "fonte": "pixabay",
+      "id": "185341",
+      "query": "data center server racks blue lights",
+      "pagina_origem": "https://pixabay.com/videos/id-185341/",
+      "usado_em": "2026-12-28T13:22:26.289495"
+    },
+    "pixabay_564": {
+      "fonte": "pixabay",
+      "id": "564",
+      "query": "artificial intelligence brain digital dark",
+      "pagina_origem": "https://pixabay.com/videos/id-564/",
+      "usado_em": "2026-12-28T13:22:26.289495"
+    },
+    "pixabay_40054": {
+      "fonte": "pixabay",
+      "id": "40054",
+      "query": "industrial robot arm dark factory",
+      "pagina_origem": "https://pixabay.com/videos/id-40054/",
+      "usado_em": "2026-12-28T13:22:26.289495"
+    },
+    "pixabay_8686": {
+      "fonte": "pixabay",
+      "id": "8686",
+      "query": "industrial robot arm dark factory",
+      "pagina_origem": "https://pixabay.com/videos/id-8686/",
+      "usado_em": "2026-12-28T13:22:26.289495"
     }
   },
   "roteiros_usados": [
