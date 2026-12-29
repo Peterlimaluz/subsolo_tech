@@ -908,6 +908,17 @@
         "pixabay_147384"
       ],
       "atualizado_em": "2026-12-29T00:56:07.532865"
+    },
+    "shorts_20261229_041117": {
+      "formato": "shorts",
+      "titulo": "O Novo Malware Com IA Que Muda de Código Para Fugir do Antivírus #Shorts",
+      "status": "postado",
+      "youtube_id": "-UJsnzT3eCA",
+      "url_youtube": "https://youtu.be/-UJsnzT3eCA",
+      "clipes_ids": [
+        "pixabay_8255"
+      ],
+      "atualizado_em": "2026-12-29T04:12:10.010434"
     }
   },
   "clipes_usados": {
@@ -4403,6 +4414,13 @@
       "query": "deep ocean underwater cables dark",
       "pagina_origem": "https://pixabay.com/videos/id-147384/",
       "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_8255": {
+      "fonte": "pixabay",
+      "id": "8255",
+      "query": "smartphone futuristic hologram dark",
+      "pagina_origem": "https://pixabay.com/videos/id-8255/",
+      "usado_em": "2026-12-29T04:12:10.006279"
     }
   },
   "roteiros_usados": [
