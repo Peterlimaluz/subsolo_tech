@@ -888,6 +888,26 @@
         "pixabay_8686"
       ],
       "atualizado_em": "2026-12-28T13:22:26.293746"
+    },
+    "longo_20261229_005106": {
+      "formato": "longo",
+      "titulo": "Vírus no WhatsApp e Malware Com IA: As Novas Ameaças Digitais no Brasil",
+      "status": "postado",
+      "youtube_id": "r9TMdGIyem8",
+      "url_youtube": "https://youtu.be/r9TMdGIyem8",
+      "clipes_ids": [
+        "pixabay_7558",
+        "pixabay_136259",
+        "pixabay_3741",
+        "pixabay_39812",
+        "pixabay_134252",
+        "pixabay_2807",
+        "pixabay_115543",
+        "pixabay_4732",
+        "pixabay_238543",
+        "pixabay_147384"
+      ],
+      "atualizado_em": "2026-12-29T00:56:07.532865"
     }
   },
   "clipes_usados": {
@@ -4313,6 +4333,76 @@
       "query": "industrial robot arm dark factory",
       "pagina_origem": "https://pixabay.com/videos/id-8686/",
       "usado_em": "2026-12-28T13:22:26.289495"
+    },
+    "pixabay_7558": {
+      "fonte": "pixabay",
+      "id": "7558",
+      "query": "computer motherboard gpu hardware closeup dark",
+      "pagina_origem": "https://pixabay.com/videos/id-7558/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_136259": {
+      "fonte": "pixabay",
+      "id": "136259",
+      "query": "cybersecurity code terminal monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-136259/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_3741": {
+      "fonte": "pixabay",
+      "id": "3741",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-3741/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_39812": {
+      "fonte": "pixabay",
+      "id": "39812",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-39812/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_134252": {
+      "fonte": "pixabay",
+      "id": "134252",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-134252/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_2807": {
+      "fonte": "pixabay",
+      "id": "2807",
+      "query": "computer motherboard gpu hardware closeup dark",
+      "pagina_origem": "https://pixabay.com/videos/id-2807/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_115543": {
+      "fonte": "pixabay",
+      "id": "115543",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-115543/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_4732": {
+      "fonte": "pixabay",
+      "id": "4732",
+      "query": "cybersecurity code terminal monitor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4732/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_238543": {
+      "fonte": "pixabay",
+      "id": "238543",
+      "query": "satellite orbiting earth space dark",
+      "pagina_origem": "https://pixabay.com/videos/id-238543/",
+      "usado_em": "2026-12-29T00:56:07.528564"
+    },
+    "pixabay_147384": {
+      "fonte": "pixabay",
+      "id": "147384",
+      "query": "deep ocean underwater cables dark",
+      "pagina_origem": "https://pixabay.com/videos/id-147384/",
+      "usado_em": "2026-12-29T00:56:07.528564"
     }
   },
   "roteiros_usados": [
