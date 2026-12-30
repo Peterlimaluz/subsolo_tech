@@ -1,10 +1,10 @@
-name: Agente Subsolo Tech v5
+name: Agente Senhora Intuição v4 (1 Longo + 2 Shorts)
 
 on:
   schedule:
-    - cron: '0 13 * * *'   # 10:00 BRT (Longo / Auto)
-    - cron: '0 17 * * *'   # 14:00 BRT (Short 1)
-    - cron: '0 22 * * *'   # 19:00 BRT (Short 2)
+    - cron: '0 13 * * *'   # 10:00 BRT (prioriza o 1 Longo diário)
+    - cron: '0 17 * * *'   # 14:00 BRT (Short 1 do dia)
+    - cron: '0 22 * * *'   # 19:00 BRT (Short 2 do dia)
   workflow_dispatch:
     inputs:
       modo:
@@ -13,7 +13,7 @@ on:
         default: 'auto'
 
 concurrency:
-  group: subsolo-tech-publisher
+  group: senhora-intuicao-publisher
   cancel-in-progress: false
 
 jobs:
@@ -33,14 +33,18 @@ jobs:
       - name: Instalar FFmpeg e dependências
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
-          pip install -r requirements.txt
+          pip install -r requirements.txt Pillow edge-tts
 
-      - name: Executar agente Subsolo Tech v5
+      - name: Executar agente Senhora Intuição v4
         env:
+          TZ: America/Sao_Paulo
+          YT_PRIVACY_STATUS: public
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -52,9 +56,9 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add data/historico.json data/historico_temas_tech.json || true
+          git add data/historico.json data/historico_supabase.json || true
           if ! git diff --cached --quiet; then
-            git commit -m "Atualiza historico Subsolo Tech v5 [skip ci]"
+            git commit -m "Atualiza historico Senhora Intuicao v4 [skip ci]"
             git pull --no-rebase -X ours origin main || true
             git push origin main
           fi
