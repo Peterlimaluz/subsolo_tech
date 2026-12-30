@@ -930,6 +930,18 @@
         "pixabay_116577"
       ],
       "atualizado_em": "2026-12-29T13:07:08.958684"
+    },
+    "longo_20261230_023659": {
+      "formato": "longo",
+      "titulo": "Por Que a Inteligência Artificial Está Tentando Fugir da Terra",
+      "status": "postado",
+      "youtube_id": "rafmO4rgOoI",
+      "url_youtube": "https://youtu.be/rafmO4rgOoI",
+      "clipes_ids": [
+        "pixabay_140078",
+        "pixabay_5277"
+      ],
+      "atualizado_em": "2026-12-30T02:44:02.151509"
     }
   },
   "clipes_usados": {
@@ -4439,6 +4451,20 @@
       "query": "satellite space earth orbit dark",
       "pagina_origem": "https://pixabay.com/videos/id-116577/",
       "usado_em": "2026-12-29T13:07:08.954990"
+    },
+    "pixabay_140078": {
+      "fonte": "pixabay",
+      "id": "140078",
+      "query": "server room data center dark neon lights",
+      "pagina_origem": "https://pixabay.com/videos/id-140078/",
+      "usado_em": "2026-12-30T02:44:02.147995"
+    },
+    "pixabay_5277": {
+      "fonte": "pixabay",
+      "id": "5277",
+      "query": "server room data center dark neon lights",
+      "pagina_origem": "https://pixabay.com/videos/id-5277/",
+      "usado_em": "2026-12-30T02:44:02.147995"
     }
   },
   "roteiros_usados": [
