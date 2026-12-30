@@ -942,6 +942,17 @@
         "pixabay_5277"
       ],
       "atualizado_em": "2026-12-30T02:44:02.151509"
+    },
+    "shorts_20261230_130630": {
+      "formato": "shorts",
+      "titulo": "O Que Acontece Quando Um Navio Rompe Um Cabo Submarino da Internet #Shorts",
+      "status": "postado",
+      "youtube_id": "hrPfP2u2QwQ",
+      "url_youtube": "https://youtu.be/hrPfP2u2QwQ",
+      "clipes_ids": [
+        "pixabay_130554"
+      ],
+      "atualizado_em": "2026-12-30T13:06:56.220310"
     }
   },
   "clipes_usados": {
@@ -4465,6 +4476,13 @@
       "query": "server room data center dark neon lights",
       "pagina_origem": "https://pixabay.com/videos/id-5277/",
       "usado_em": "2026-12-30T02:44:02.147995"
+    },
+    "pixabay_130554": {
+      "fonte": "pixabay",
+      "id": "130554",
+      "query": "data center server racks blue lights",
+      "pagina_origem": "https://pixabay.com/videos/id-130554/",
+      "usado_em": "2026-12-30T13:06:56.217418"
     }
   },
   "roteiros_usados": [
