@@ -1,6 +1,7 @@
 {
-  "atualizado_em": "2026-12-30T13:05:48.379922+00:00",
+  "atualizado_em": "2027-01-02T13:05:38.418293+00:00",
   "recentes_ids": [
+    "st_longo_02_guerra_chips_2nm",
     "st_short_07_cabo_submarino_rompido",
     "st_longo_01_ia_fugindo_da_terra",
     "st_short_06_agentes_ia_celular",
@@ -9,10 +10,10 @@
     "st_longo_05_virus_whatsapp_malware_ia",
     "st_short_01_spacex_1m_satelites",
     "st_short_03_asml_maquina_380m",
-    "st_longo_04_starlink_direto_celular_brasil",
-    "st_longo_03_agentes_ia_perigo_celular"
+    "st_longo_04_starlink_direto_celular_brasil"
   ],
   "recentes_pilares": [
+    "hardware_chips",
     "infra_oculta",
     "mega_infra",
     "ia_celular",
@@ -21,10 +22,10 @@
     "cyber_br",
     "mega_infra",
     "hardware_chips",
-    "mega_infra",
-    "ia_celular"
+    "mega_infra"
   ],
   "recentes_titulos": [
+    "A Guerra Silenciosa Pelos Chips de 2 Nanômetros Que Movem a IA",
     "O Que Acontece Quando Um Navio Rompe Um Cabo Submarino da Internet #Shorts",
     "Por Que a Inteligência Artificial Está Tentando Fugir da Terra",
     "Agentes de IA Já Usam Seu Celular Sozinhos: O Que Muda Agora #Shorts",
@@ -34,7 +35,6 @@
     "SpaceX Quer Colocar 1 Milhão de Satélites de IA no Espaço #Shorts",
     "A Máquina de 380 Milhões Que Dispara Lasers em Gotas de Estanho #Shorts",
     "Starlink Direto no Celular: O Fim das Áreas Sem Sinal no Brasil?",
-    "O Perigo Invisível no Seu Celular: Onde os Agentes de IA Chegaram",
-    "A Guerra Silenciosa Pelos Chips de 2 Nanômetros Que Movem a IA"
+    "O Perigo Invisível no Seu Celular: Onde os Agentes de IA Chegaram"
   ]
 }
