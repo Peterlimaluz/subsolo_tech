@@ -30,7 +30,7 @@ def _estrutura_inicial() -> dict:
 
 
 def _garantir_arquivo(db_path: str = DB_PATH):
-    os.makedirs(os.path.dirname(db_path), exist_ok=True)
+    os.makedirs(os.path.dirname(db_path) or ".", exist_ok=True)
     if not os.path.exists(db_path):
         with open(db_path, "w", encoding="utf-8") as f:
             json.dump(_estrutura_inicial(), f, indent=2, ensure_ascii=False)
@@ -201,10 +201,15 @@ def _normalizar_titulo(titulo: str) -> str:
     return normalizar_texto(titulo)
 
 
-def clipe_ja_usado(clipe_id: str, db_path: str = DB_PATH) -> bool:
+def clipe_ja_usado(fonte: str, clipe_id: str | int | None = None, db_path: str = DB_PATH) -> bool:
     dados = carregar_historico(db_path)
     usados = dados.get("clipes_usados", [])
-    return str(clipe_id) in usados if isinstance(usados, list) else False
+    chave = f"{fonte}_{clipe_id}" if clipe_id is not None else str(fonte)
+    if isinstance(usados, dict):
+        return chave in usados or str(clipe_id) in usados
+    if isinstance(usados, list):
+        return chave in usados or (clipe_id is not None and str(clipe_id) in usados)
+    return False
 
 
 def registrar_clipes_usados(clipes: list[dict], db_path: str = DB_PATH) -> None:
